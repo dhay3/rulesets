@@ -1,8 +1,8 @@
 # NAME: category-ip-geo-detect
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ip-geo-detect.list
-# HOST: 105
-# HOST-SUFFIX: 1577
-# TOTAL: 1682
+# HOST: 120
+# HOST-SUFFIX: 1583
+# TOTAL: 1703
 HOST,2ip.kamensky-lab.ru,category-ip-geo-detect
 HOST,2ip.telecom24.link,category-ip-geo-detect
 HOST,am.i.mullvad.net,category-ip-geo-detect
@@ -23,6 +23,7 @@ HOST,geo.sppopups.com,category-ip-geo-detect
 HOST,geo.wdgtsrc.com,category-ip-geo-detect
 HOST,geoip.amazing.media,category-ip-geo-detect
 HOST,geoip.junglefrog.com,category-ip-geo-detect
+HOST,geoip.noc.gov.ru,category-ip-geo-detect
 HOST,geoip.pandascore.co,category-ip-geo-detect
 HOST,geoip.rc.today,category-ip-geo-detect
 HOST,geoip.vmn.net,category-ip-geo-detect
@@ -31,6 +32,7 @@ HOST,get-my-ip.ddns.uxcom.jp,category-ip-geo-detect
 HOST,ip-check-perf.radar.cloudflare.com,category-ip-geo-detect
 HOST,ip-info.ff.avast.com,category-ip-geo-detect
 HOST,ip-scan.adspower.net,category-ip-geo-detect
+HOST,ip.admin.io.vn,category-ip-geo-detect
 HOST,ip.anoxinon.de,category-ip-geo-detect
 HOST,ip.anysrc.net,category-ip-geo-detect
 HOST,ip.changeip.com,category-ip-geo-detect
@@ -38,6 +40,7 @@ HOST,ip.cnlcp.top,category-ip-geo-detect
 HOST,ip.comss.net,category-ip-geo-detect
 HOST,ip.dnsexit.com,category-ip-geo-detect
 HOST,ip.futurelink.ink,category-ip-geo-detect
+HOST,ip.hetzner.com,category-ip-geo-detect
 HOST,ip.ipb.to,category-ip-geo-detect
 HOST,ip.ipyard.com,category-ip-geo-detect
 HOST,ip.is.cc,category-ip-geo-detect
@@ -45,10 +48,12 @@ HOST,ip.istatmenus.app,category-ip-geo-detect
 HOST,ip.itqot.ru,category-ip-geo-detect
 HOST,ip.lafibre.info,category-ip-geo-detect
 HOST,ip.liquidweb.com,category-ip-geo-detect
+HOST,ip.mail.ru,category-ip-geo-detect
 HOST,ip.mdosch.de,category-ip-geo-detect
 HOST,ip.mihana.me,category-ip-geo-detect
 HOST,ip.nc.gy,category-ip-geo-detect
 HOST,ip.net.coffee,category-ip-geo-detect
+HOST,ip.nic.ru,category-ip-geo-detect
 HOST,ip.niqu.net,category-ip-geo-detect
 HOST,ip.paco.bg,category-ip-geo-detect
 HOST,ip.preveri.si,category-ip-geo-detect
@@ -57,6 +62,7 @@ HOST,ip.samuraj-cz.com,category-ip-geo-detect
 HOST,ip.siel.si,category-ip-geo-detect
 HOST,ip.spacecom.cc,category-ip-geo-detect
 HOST,ip.telecom24.link,category-ip-geo-detect
+HOST,ip.teoh.io,category-ip-geo-detect
 HOST,ip.urls.is,category-ip-geo-detect
 HOST,ip.v4.ro.co,category-ip-geo-detect
 HOST,ip.xen.tw,category-ip-geo-detect
@@ -65,18 +71,25 @@ HOST,ip4.8n1.org,category-ip-geo-detect
 HOST,ip4.anysrc.net,category-ip-geo-detect
 HOST,ip4.istatmenus.app,category-ip-geo-detect
 HOST,ip6.8n1.org,category-ip-geo-detect
+HOST,ip6.admin.io.vn,category-ip-geo-detect
 HOST,ip6.anysrc.net,category-ip-geo-detect
 HOST,ip6.istatmenus.app,category-ip-geo-detect
+HOST,ipgeo.vercel.app,category-ip-geo-detect
 HOST,ipv4-check-perf.radar.cloudflare.com,category-ip-geo-detect
+HOST,ipv4-internet.yandex.net,category-ip-geo-detect
 HOST,ipv4-ip.api.skk.moe,category-ip-geo-detect
 HOST,ipv4.ddnspod.com,category-ip-geo-detect
 HOST,ipv4.duiadns.net,category-ip-geo-detect
+HOST,ipv4.internet.yandex.net,category-ip-geo-detect
 HOST,ipv4.mudgee.host,category-ip-geo-detect
 HOST,ipv4.nsupdate.info,category-ip-geo-detect
 HOST,ipv4.nsx.de,category-ip-geo-detect
 HOST,ipv4.whatismyip.akamai.com,category-ip-geo-detect
 HOST,ipv6-check-perf.radar.cloudflare.com,category-ip-geo-detect
+HOST,ipv6-internet.yandex.net,category-ip-geo-detect
+HOST,ipv6-ip.hetzner.com,category-ip-geo-detect
 HOST,ipv6.ddnspod.com,category-ip-geo-detect
+HOST,ipv6.internet.yandex.net,category-ip-geo-detect
 HOST,ipv6.mudgee.host,category-ip-geo-detect
 HOST,ipv6.nsupdate.info,category-ip-geo-detect
 HOST,ipv6.nsx.de,category-ip-geo-detect
@@ -96,11 +109,12 @@ HOST,myip.serverplus.tw,category-ip-geo-detect
 HOST,myip.telespex.com,category-ip-geo-detect
 HOST,myip.valkos.by,category-ip-geo-detect
 HOST,twojeip.wp.pl,category-ip-geo-detect
+HOST,v6ip.mail.ru,category-ip-geo-detect
 HOST,whatismyip.akamai.com,category-ip-geo-detect
 HOST,whatismyip.unc.edu,category-ip-geo-detect
 HOST,whatsmyip.mw-rmm.barracudamsp.com,category-ip-geo-detect
-HOST-SUFFIX,iplookup.xyz,category-ip-geo-detect
-HOST-SUFFIX,infosniper.net,category-ip-geo-detect
+HOST-SUFFIX,ipmaxc.com,category-ip-geo-detect
+HOST-SUFFIX,ipchecker.ir,category-ip-geo-detect
 HOST-SUFFIX,1ip.fr,category-ip-geo-detect
 HOST-SUFFIX,1ip.io,category-ip-geo-detect
 HOST-SUFFIX,1ip.it,category-ip-geo-detect
@@ -169,14 +183,14 @@ HOST-SUFFIX,bulkgeoip.com,category-ip-geo-detect
 HOST-SUFFIX,canhazip.com,category-ip-geo-detect
 HOST-SUFFIX,canhazip.ir,category-ip-geo-detect
 HOST-SUFFIX,cekip.id,category-ip-geo-detect
-HOST-SUFFIX,cekipsaya.com,category-ip-geo-detect
+HOST-SUFFIX,ipme.cc,category-ip-geo-detect
 HOST-SUFFIX,chaip.org,category-ip-geo-detect
 HOST-SUFFIX,chaipip.com,category-ip-geo-detect
 HOST-SUFFIX,check-host.cc,category-ip-geo-detect
 HOST-SUFFIX,check-host.eu,category-ip-geo-detect
 HOST-SUFFIX,check-host.net,category-ip-geo-detect
 HOST-SUFFIX,check-ip.at,category-ip-geo-detect
-HOST-SUFFIX,check-ip.cc,category-ip-geo-detect
+HOST-SUFFIX,02ip.ru,category-ip-geo-detect
 HOST-SUFFIX,check-ip.eu,category-ip-geo-detect
 HOST-SUFFIX,check-ip.vn,category-ip-geo-detect
 HOST-SUFFIX,check-my-ip.co,category-ip-geo-detect
@@ -322,6 +336,7 @@ HOST-SUFFIX,geoipy.com,category-ip-geo-detect
 HOST-SUFFIX,geojs.io,category-ip-geo-detect
 HOST-SUFFIX,geolocation-db.com,category-ip-geo-detect
 HOST-SUFFIX,geolocation.com,category-ip-geo-detect
+HOST-SUFFIX,geomyip.com,category-ip-geo-detect
 HOST-SUFFIX,geoplugin.com,category-ip-geo-detect
 HOST-SUFFIX,geoplugin.net,category-ip-geo-detect
 HOST-SUFFIX,get-ipv4.com,category-ip-geo-detect
@@ -433,7 +448,7 @@ HOST-SUFFIX,inet-ip.info,category-ip-geo-detect
 HOST-SUFFIX,infobyip.com,category-ip-geo-detect
 HOST-SUFFIX,infoip.ca,category-ip-geo-detect
 HOST-SUFFIX,infoip.ro,category-ip-geo-detect
-HOST-SUFFIX,iply.dev,category-ip-geo-detect
+HOST-SUFFIX,infosniper.net,category-ip-geo-detect
 HOST-SUFFIX,instantip.org,category-ip-geo-detect
 HOST-SUFFIX,ip-1.com,category-ip-geo-detect
 HOST-SUFFIX,ip-1.ru,category-ip-geo-detect
@@ -676,7 +691,7 @@ HOST-SUFFIX,ipcheck.tools,category-ip-geo-detect
 HOST-SUFFIX,ipcheck.top,category-ip-geo-detect
 HOST-SUFFIX,ipcheck.vn,category-ip-geo-detect
 HOST-SUFFIX,ipchecker.io,category-ip-geo-detect
-HOST-SUFFIX,ipchecker.ir,category-ip-geo-detect
+HOST-SUFFIX,ipme.app,category-ip-geo-detect
 HOST-SUFFIX,ipchecker.net,category-ip-geo-detect
 HOST-SUFFIX,ipchecker.no,category-ip-geo-detect
 HOST-SUFFIX,ipchecker.online,category-ip-geo-detect
@@ -733,7 +748,7 @@ HOST-SUFFIX,ipecho.net,category-ip-geo-detect
 HOST-SUFFIX,ipfighter.com,category-ip-geo-detect
 HOST-SUFFIX,ipfind.io,category-ip-geo-detect
 HOST-SUFFIX,ipfind.net,category-ip-geo-detect
-HOST-SUFFIX,ipmango.com,category-ip-geo-detect
+HOST-SUFFIX,ipfinder.app,category-ip-geo-detect
 HOST-SUFFIX,ipfinder.de,category-ip-geo-detect
 HOST-SUFFIX,ipfinder.io,category-ip-geo-detect
 HOST-SUFFIX,ipfinder.ir,category-ip-geo-detect
@@ -863,12 +878,12 @@ HOST-SUFFIX,iplookup.live,category-ip-geo-detect
 HOST-SUFFIX,iplookup.nl,category-ip-geo-detect
 HOST-SUFFIX,iplookup.site,category-ip-geo-detect
 HOST-SUFFIX,iplookup.top,category-ip-geo-detect
-HOST-SUFFIX,jsonip.com,category-ip-geo-detect
+HOST-SUFFIX,iplookup.xyz,category-ip-geo-detect
+HOST-SUFFIX,iply.dev,category-ip-geo-detect
+HOST-SUFFIX,ipmango.com,category-ip-geo-detect
+HOST-SUFFIX,check-ip.cc,category-ip-geo-detect
 HOST-SUFFIX,101ip.ru,category-ip-geo-detect
-HOST-SUFFIX,ipfinder.app,category-ip-geo-detect
-HOST-SUFFIX,ipmaxc.com,category-ip-geo-detect
-HOST-SUFFIX,ipme.app,category-ip-geo-detect
-HOST-SUFFIX,ipme.cc,category-ip-geo-detect
+HOST-SUFFIX,cekipsaya.com,category-ip-geo-detect
 HOST-SUFFIX,ipme.co,category-ip-geo-detect
 HOST-SUFFIX,ipme.in,category-ip-geo-detect
 HOST-SUFFIX,ipme.nl,category-ip-geo-detect
@@ -928,6 +943,7 @@ HOST-SUFFIX,ipsee.io,category-ip-geo-detect
 HOST-SUFFIX,ipsee.ru,category-ip-geo-detect
 HOST-SUFFIX,ipshow.de,category-ip-geo-detect
 HOST-SUFFIX,ipshow.me,category-ip-geo-detect
+HOST-SUFFIX,ipshu.com,category-ip-geo-detect
 HOST-SUFFIX,ipsimple.org,category-ip-geo-detect
 HOST-SUFFIX,ipsnapshot.com,category-ip-geo-detect
 HOST-SUFFIX,ipsorgu.com,category-ip-geo-detect
@@ -969,8 +985,10 @@ HOST-SUFFIX,ipvoid.io,category-ip-geo-detect
 HOST-SUFFIX,ipwhitelist.dev,category-ip-geo-detect
 HOST-SUFFIX,ipwho.am,category-ip-geo-detect
 HOST-SUFFIX,ipwho.de,category-ip-geo-detect
+HOST-SUFFIX,ipwho.io,category-ip-geo-detect
 HOST-SUFFIX,ipwho.is,category-ip-geo-detect
 HOST-SUFFIX,ipwho.net,category-ip-geo-detect
+HOST-SUFFIX,ipwho.org,category-ip-geo-detect
 HOST-SUFFIX,ipwhois.app,category-ip-geo-detect
 HOST-SUFFIX,ipwhois.info,category-ip-geo-detect
 HOST-SUFFIX,ipwhois.io,category-ip-geo-detect
@@ -981,7 +999,7 @@ HOST-SUFFIX,ipyou.net,category-ip-geo-detect
 HOST-SUFFIX,its-my-ip.com,category-ip-geo-detect
 HOST-SUFFIX,jakajemojeipadresa.cz,category-ip-geo-detect
 HOST-SUFFIX,jakijestmojadresip.pl,category-ip-geo-detect
-HOST-SUFFIX,02ip.ru,category-ip-geo-detect
+HOST-SUFFIX,jsonip.com,category-ip-geo-detect
 HOST-SUFFIX,jsonip.dev,category-ip-geo-detect
 HOST-SUFFIX,jsonip.io,category-ip-geo-detect
 HOST-SUFFIX,kiemtraip.com,category-ip-geo-detect
@@ -1152,8 +1170,10 @@ HOST-SUFFIX,myaddress.net,category-ip-geo-detect
 HOST-SUFFIX,myaddress.network,category-ip-geo-detect
 HOST-SUFFIX,myexternalip.com,category-ip-geo-detect
 HOST-SUFFIX,myip.ae,category-ip-geo-detect
+HOST-SUFFIX,myip.ai,category-ip-geo-detect
 HOST-SUFFIX,myip.al,category-ip-geo-detect
 HOST-SUFFIX,myip.at,category-ip-geo-detect
+HOST-SUFFIX,myip.bg,category-ip-geo-detect
 HOST-SUFFIX,myip.by,category-ip-geo-detect
 HOST-SUFFIX,myip.casa,category-ip-geo-detect
 HOST-SUFFIX,myip.ch,category-ip-geo-detect
@@ -1164,6 +1184,7 @@ HOST-SUFFIX,myip.com,category-ip-geo-detect
 HOST-SUFFIX,yourip.cc,category-ip-geo-detect
 HOST-SUFFIX,yourip.biz,category-ip-geo-detect
 HOST-SUFFIX,youip.net,category-ip-geo-detect
+HOST-SUFFIX,youip.ir,category-ip-geo-detect
 HOST-SUFFIX,myip.cx,category-ip-geo-detect
 HOST-SUFFIX,myip.cz,category-ip-geo-detect
 HOST-SUFFIX,myip.dk,category-ip-geo-detect
@@ -1173,6 +1194,7 @@ HOST-SUFFIX,myip.et,category-ip-geo-detect
 HOST-SUFFIX,myip.eu,category-ip-geo-detect
 HOST-SUFFIX,myip.expert,category-ip-geo-detect
 HOST-SUFFIX,myip.fi,category-ip-geo-detect
+HOST-SUFFIX,myip.foo,category-ip-geo-detect
 HOST-SUFFIX,myip.ge,category-ip-geo-detect
 HOST-SUFFIX,myip.help,category-ip-geo-detect
 HOST-SUFFIX,myip.hk,category-ip-geo-detect
@@ -1195,6 +1217,7 @@ HOST-SUFFIX,myip.my,category-ip-geo-detect
 HOST-SUFFIX,myip.network,category-ip-geo-detect
 HOST-SUFFIX,myip.ng,category-ip-geo-detect
 HOST-SUFFIX,myip.nl,category-ip-geo-detect
+HOST-SUFFIX,myip.now,category-ip-geo-detect
 HOST-SUFFIX,myip.one,category-ip-geo-detect
 HOST-SUFFIX,myip.page,category-ip-geo-detect
 HOST-SUFFIX,myip.pt,category-ip-geo-detect
@@ -1206,11 +1229,15 @@ HOST-SUFFIX,myip.ru,category-ip-geo-detect
 HOST-SUFFIX,myip.sg,category-ip-geo-detect
 HOST-SUFFIX,myip.sh,category-ip-geo-detect
 HOST-SUFFIX,myip.sk,category-ip-geo-detect
+HOST-SUFFIX,myip.tech,category-ip-geo-detect
 HOST-SUFFIX,myip.tf,category-ip-geo-detect
 HOST-SUFFIX,myip.top,category-ip-geo-detect
 HOST-SUFFIX,myip.uz,category-ip-geo-detect
 HOST-SUFFIX,myip.vc,category-ip-geo-detect
+HOST-SUFFIX,myip.world,category-ip-geo-detect
+HOST-SUFFIX,myip.ws,category-ip-geo-detect
 HOST-SUFFIX,myip.wtf,category-ip-geo-detect
+HOST-SUFFIX,myip.xyz,category-ip-geo-detect
 HOST-SUFFIX,myip.yt,category-ip-geo-detect
 HOST-SUFFIX,myip.zone,category-ip-geo-detect
 HOST-SUFFIX,myip4.de,category-ip-geo-detect
@@ -1256,7 +1283,7 @@ HOST-SUFFIX,myipnow.de,category-ip-geo-detect
 HOST-SUFFIX,myipnow.net,category-ip-geo-detect
 HOST-SUFFIX,myipnow.ru,category-ip-geo-detect
 HOST-SUFFIX,myipnumber.com,category-ip-geo-detect
-HOST-SUFFIX,youip.ir,category-ip-geo-detect
+HOST-SUFFIX,yip.su,category-ip-geo-detect
 HOST-SUFFIX,myipnumber.org,category-ip-geo-detect
 HOST-SUFFIX,myiprightnow.com,category-ip-geo-detect
 HOST-SUFFIX,myipshow.com,category-ip-geo-detect
@@ -1264,7 +1291,7 @@ HOST-SUFFIX,myipv4.info,category-ip-geo-detect
 HOST-SUFFIX,myipv4.ir,category-ip-geo-detect
 HOST-SUFFIX,myipv4.ru,category-ip-geo-detect
 HOST-SUFFIX,myipv64.de,category-ip-geo-detect
-HOST-SUFFIX,yip.su,category-ip-geo-detect
+HOST-SUFFIX,yip.is,category-ip-geo-detect
 HOST-SUFFIX,mylocation.is,category-ip-geo-detect
 HOST-SUFFIX,mylocation.org,category-ip-geo-detect
 HOST-SUFFIX,mylocation.site,category-ip-geo-detect
@@ -1273,6 +1300,7 @@ HOST-SUFFIX,mypublicip.com,category-ip-geo-detect
 HOST-SUFFIX,mypublicip.io,category-ip-geo-detect
 HOST-SUFFIX,mypublicip.live,category-ip-geo-detect
 HOST-SUFFIX,mypublicip.net,category-ip-geo-detect
+HOST-SUFFIX,nekudo.com,category-ip-geo-detect
 HOST-SUFFIX,nemip.dk,category-ip-geo-detect
 HOST-SUFFIX,networkdatalabs.com,category-ip-geo-detect
 HOST-SUFFIX,nexip.online,category-ip-geo-detect
@@ -1288,7 +1316,7 @@ HOST-SUFFIX,ping123.app,category-ip-geo-detect
 HOST-SUFFIX,pingip.co,category-ip-geo-detect
 HOST-SUFFIX,pixelscan.net,category-ip-geo-detect
 HOST-SUFFIX,plainip.com,category-ip-geo-detect
-HOST-SUFFIX,yip.is,category-ip-geo-detect
+HOST-SUFFIX,yalala.net,category-ip-geo-detect
 HOST-SUFFIX,proxycheck.in,category-ip-geo-detect
 HOST-SUFFIX,proxycheck.info,category-ip-geo-detect
 HOST-SUFFIX,proxycheck.io,category-ip-geo-detect
@@ -1301,7 +1329,7 @@ HOST-SUFFIX,publicip.info,category-ip-geo-detect
 HOST-SUFFIX,publicip.is,category-ip-geo-detect
 HOST-SUFFIX,publicip.me,category-ip-geo-detect
 HOST-SUFFIX,publicip.org,category-ip-geo-detect
-HOST-SUFFIX,yalala.net,category-ip-geo-detect
+HOST-SUFFIX,yalala.com,category-ip-geo-detect
 HOST-SUFFIX,queip.es,category-ip-geo-detect
 HOST-SUFFIX,queip.info,category-ip-geo-detect
 HOST-SUFFIX,radarip.ru,category-ip-geo-detect
@@ -1310,7 +1338,7 @@ HOST-SUFFIX,realip.me,category-ip-geo-detect
 HOST-SUFFIX,realip.site,category-ip-geo-detect
 HOST-SUFFIX,reallyfreegeoip.org,category-ip-geo-detect
 HOST-SUFFIX,saberip.es,category-ip-geo-detect
-HOST-SUFFIX,yalala.com,category-ip-geo-detect
+HOST-SUFFIX,xpl1.ir,category-ip-geo-detect
 HOST-SUFFIX,scamalytics.com,category-ip-geo-detect
 HOST-SUFFIX,scamalytics.org,category-ip-geo-detect
 HOST-SUFFIX,scanip.co,category-ip-geo-detect
@@ -1325,7 +1353,7 @@ HOST-SUFFIX,seemyip.xyz,category-ip-geo-detect
 HOST-SUFFIX,showip.ai,category-ip-geo-detect
 HOST-SUFFIX,showip.at,category-ip-geo-detect
 HOST-SUFFIX,showip.com,category-ip-geo-detect
-HOST-SUFFIX,xpl1.ir,category-ip-geo-detect
+HOST-SUFFIX,xn--220bz30b9rbh9x.kr,category-ip-geo-detect
 HOST-SUFFIX,showip.fyi,category-ip-geo-detect
 HOST-SUFFIX,showip.net,category-ip-geo-detect
 HOST-SUFFIX,showip.online,category-ip-geo-detect
@@ -1335,10 +1363,10 @@ HOST-SUFFIX,showmemyip.com,category-ip-geo-detect
 HOST-SUFFIX,showmyip.au,category-ip-geo-detect
 HOST-SUFFIX,showmyip.biz,category-ip-geo-detect
 HOST-SUFFIX,showmyip.ca,category-ip-geo-detect
-HOST-SUFFIX,xn--220bz30b9rbh9x.kr,category-ip-geo-detect
-HOST-SUFFIX,showmyip.com,category-ip-geo-detect
 HOST-SUFFIX,xmyip.ru,category-ip-geo-detect
+HOST-SUFFIX,showmyip.com,category-ip-geo-detect
 HOST-SUFFIX,xmyip.com,category-ip-geo-detect
+HOST-SUFFIX,wtfismyip.com,category-ip-geo-detect
 HOST-SUFFIX,showmyip.dev,category-ip-geo-detect
 HOST-SUFFIX,showmyip.es,category-ip-geo-detect
 HOST-SUFFIX,showmyip.eu,category-ip-geo-detect
@@ -1363,7 +1391,7 @@ HOST-SUFFIX,telize.com,category-ip-geo-detect
 HOST-SUFFIX,telize.net,category-ip-geo-detect
 HOST-SUFFIX,telize.org,category-ip-geo-detect
 HOST-SUFFIX,thatsmyip.com,category-ip-geo-detect
-HOST-SUFFIX,wtfismyip.com,category-ip-geo-detect
+HOST-SUFFIX,wl.gl,category-ip-geo-detect
 HOST-SUFFIX,thisismyip.com,category-ip-geo-detect
 HOST-SUFFIX,tnedi.me,category-ip-geo-detect
 HOST-SUFFIX,tnx.nl,category-ip-geo-detect
@@ -1401,6 +1429,7 @@ HOST-SUFFIX,vpnapi.io,category-ip-geo-detect
 HOST-SUFFIX,vpndetection.io,category-ip-geo-detect
 HOST-SUFFIX,vpndetection.net,category-ip-geo-detect
 HOST-SUFFIX,vpng.net,category-ip-geo-detect
+HOST-SUFFIX,vpnmentor.com,category-ip-geo-detect
 HOST-SUFFIX,wanip.at,category-ip-geo-detect
 HOST-SUFFIX,wanip.be,category-ip-geo-detect
 HOST-SUFFIX,wanip.cc,category-ip-geo-detect
@@ -1415,6 +1444,7 @@ HOST-SUFFIX,wasistmeineip.net,category-ip-geo-detect
 HOST-SUFFIX,watisjeipadres.nl,category-ip-geo-detect
 HOST-SUFFIX,watismijnipadres.net,category-ip-geo-detect
 HOST-SUFFIX,watismijnipadres.nl,category-ip-geo-detect
+HOST-SUFFIX,webbrowsertools.com,category-ip-geo-detect
 HOST-SUFFIX,webrtcleakshield.org,category-ip-geo-detect
 HOST-SUFFIX,wgetip.com,category-ip-geo-detect
 HOST-SUFFIX,wgetip.net,category-ip-geo-detect
@@ -1424,7 +1454,7 @@ HOST-SUFFIX,what-is-my-ip.org,category-ip-geo-detect
 HOST-SUFFIX,whatanip.com,category-ip-geo-detect
 HOST-SUFFIX,whatileak.com,category-ip-geo-detect
 HOST-SUFFIX,whatip.ca,category-ip-geo-detect
-HOST-SUFFIX,wl.gl,category-ip-geo-detect
+HOST-SUFFIX,wieistmeineip.online,category-ip-geo-detect
 HOST-SUFFIX,whatip.de,category-ip-geo-detect
 HOST-SUFFIX,whatip.info,category-ip-geo-detect
 HOST-SUFFIX,whatip.kr,category-ip-geo-detect
@@ -1445,8 +1475,8 @@ HOST-SUFFIX,whatismyip.cc,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.ch,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.cloud,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.com,category-ip-geo-detect
-HOST-SUFFIX,wieistmeineip.online,category-ip-geo-detect
 HOST-SUFFIX,wieistmeineip.info,category-ip-geo-detect
+HOST-SUFFIX,wieistmeineip.eu,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.dk,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.fi,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.fyi,category-ip-geo-detect
@@ -1555,10 +1585,9 @@ HOST-SUFFIX,wie-ist-meine-ip.org,category-ip-geo-detect
 HOST-SUFFIX,wieistmeineip.at,category-ip-geo-detect
 HOST-SUFFIX,wieistmeineip.ch,category-ip-geo-detect
 HOST-SUFFIX,wieistmeineip.de,category-ip-geo-detect
-HOST-SUFFIX,wieistmeineip.eu,category-ip-geo-detect
-HOST-SUFFIX,bgp.he.net,category-ip-geo-detect
-HOST-SUFFIX,ip.net.pl,category-ip-geo-detect
-HOST-SUFFIX,whatip.co.uk,category-ip-geo-detect
+HOST-SUFFIX,iprapido.com.br,category-ip-geo-detect
+HOST-SUFFIX,iplocation.co.uk,category-ip-geo-detect
+HOST-SUFFIX,localizaip.com.br,category-ip-geo-detect
 HOST-SUFFIX,thisismyip.co.uk,category-ip-geo-detect
 HOST-SUFFIX,showmyip.com.br,category-ip-geo-detect
 HOST-SUFFIX,showmyip.com.ar,category-ip-geo-detect
@@ -1566,12 +1595,13 @@ HOST-SUFFIX,showmyip.co.uk,category-ip-geo-detect
 HOST-SUFFIX,showip.com.tw,category-ip-geo-detect
 HOST-SUFFIX,sabermeuip.com.br,category-ip-geo-detect
 HOST-SUFFIX,queip.com.br,category-ip-geo-detect
-HOST-SUFFIX,test-ipv6.arauc.br,category-ip-geo-detect
+HOST-SUFFIX,proxycheck.com.tw,category-ip-geo-detect
 HOST-SUFFIX,mylocation.co.kr,category-ip-geo-detect
 HOST-SUFFIX,myipnumber.com.br,category-ip-geo-detect
 HOST-SUFFIX,myip.com.ua,category-ip-geo-detect
 HOST-SUFFIX,myip.com.tw,category-ip-geo-detect
 HOST-SUFFIX,myip.com.br,category-ip-geo-detect
+HOST-SUFFIX,ipscan.com.br,category-ip-geo-detect
 HOST-SUFFIX,myip.co.il,category-ip-geo-detect
 HOST-SUFFIX,my-ip.co.il,category-ip-geo-detect
 HOST-SUFFIX,mojip.com.pl,category-ip-geo-detect
@@ -1581,36 +1611,27 @@ HOST-SUFFIX,moj-ip.com.pl,category-ip-geo-detect
 HOST-SUFFIX,meuipfacil.com.br,category-ip-geo-detect
 HOST-SUFFIX,meuip.net.br,category-ip-geo-detect
 HOST-SUFFIX,meuip.com.br,category-ip-geo-detect
-HOST-SUFFIX,geoip.nekudo.com,category-ip-geo-detect
-HOST-SUFFIX,ipv6-internet.yandex.net,category-ip-geo-detect
-HOST-SUFFIX,ip.hetzner.com,category-ip-geo-detect
-HOST-SUFFIX,ip.mail.ru,category-ip-geo-detect
-HOST-SUFFIX,ip.nic.ru,category-ip-geo-detect
 HOST-SUFFIX,ip.pe.kr,category-ip-geo-detect
 HOST-SUFFIX,ip.skk.moe,category-ip-geo-detect
+HOST-SUFFIX,test-ipv6.arauc.br,category-ip-geo-detect
 HOST-SUFFIX,ip.tyk.nu,category-ip-geo-detect
-HOST-SUFFIX,ipgeo.vercel.app,category-ip-geo-detect
 HOST-SUFFIX,meuenderecoip.com.br,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.com.tw,category-ip-geo-detect
-HOST-SUFFIX,proxycheck.com.tw,category-ip-geo-detect
+HOST-SUFFIX,whatip.co.uk,category-ip-geo-detect
 HOST-SUFFIX,whatismyip.com.br,category-ip-geo-detect
-HOST-SUFFIX,ipv4-internet.yandex.net,category-ip-geo-detect
-HOST-SUFFIX,localizaip.com.br,category-ip-geo-detect
-HOST-SUFFIX,ipscan.com.br,category-ip-geo-detect
-HOST-SUFFIX,iprapido.com.br,category-ip-geo-detect
-HOST-SUFFIX,iplocation.co.uk,category-ip-geo-detect
+HOST-SUFFIX,getmyipaddress.co.uk,category-ip-geo-detect
 HOST-SUFFIX,ipcheck.com.br,category-ip-geo-detect
 HOST-SUFFIX,ipaddresscheck.co.uk,category-ip-geo-detect
 HOST-SUFFIX,ipaddress.co.uk,category-ip-geo-detect
-HOST-SUFFIX,test.version6.ru,category-ip-geo-detect
+HOST-SUFFIX,ip.net.pl,category-ip-geo-detect
 HOST-SUFFIX,ip.etc.br,category-ip-geo-detect
 HOST-SUFFIX,ip.com.ro,category-ip-geo-detect
-HOST-SUFFIX,getmyipaddress.co.uk,category-ip-geo-detect
+HOST-SUFFIX,myip.com.au,category-ip-geo-detect
 HOST-SUFFIX,geoip.co.uk,category-ip-geo-detect
 HOST-SUFFIX,dnsleaktest.co.uk,category-ip-geo-detect
 HOST-SUFFIX,checkip.com.vn,category-ip-geo-detect
 HOST-SUFFIX,checkip.com.br,category-ip-geo-detect
-HOST-SUFFIX,test-ipv6.triplebit.us,category-ip-geo-detect
+HOST-SUFFIX,bgp.he.net,category-ip-geo-detect
 HOST-SUFFIX,address.co.il,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.cgates.lt,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.roedu.net,category-ip-geo-detect
@@ -1624,9 +1645,9 @@ HOST-SUFFIX,test-ipv6.noroutetohost.net,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.freerangecloud.com,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.amelek.net,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.coloradointerlink.net,category-ip-geo-detect
-HOST-SUFFIX,ipv4.internet.yandex.net,category-ip-geo-detect
-HOST-SUFFIX,geoip.noc.gov.ru,category-ip-geo-detect
-HOST-SUFFIX,ipv6.internet.yandex.net,category-ip-geo-detect
+HOST-SUFFIX,test-ipv6.triplebit.us,category-ip-geo-detect
+HOST-SUFFIX,test.version6.ru,category-ip-geo-detect
+HOST-SUFFIX,ip.api.skk.moe,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.ams.vr.org,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.cs.umd.edu,category-ip-geo-detect
 HOST-SUFFIX,test-ipv6.csclub.uwaterloo.ca,category-ip-geo-detect
@@ -1682,6 +1703,6 @@ HOST,ip.webmasterhome.cn,category-ip-geo-detect
 HOST,ipv6test.wcode.net,category-ip-geo-detect
 HOST,mip.chinaz.com,category-ip-geo-detect
 HOST,v6test.ipgg.cn,category-ip-geo-detect
-HOST-SUFFIX,whois.pconline.com.cn,category-ip-geo-detect
+HOST,whois.pconline.com.cn,category-ip-geo-detect
 HOST-SUFFIX,myip.la,category-ip-geo-detect
 HOST-SUFFIX,testipv6.cn,category-ip-geo-detect
