@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
 # HOST: 776
-# HOST-SUFFIX: 26473
-# TOTAL: 27249
+# HOST-SUFFIX: 26474
+# TOTAL: 27250
 HOST,1password.drift.click,geolocation-!cn
 HOST,3dns-1.adobe.com,geolocation-!cn
 HOST,3dns-2.adobe.com,geolocation-!cn
@@ -853,7 +853,7 @@ HOST-SUFFIX,apple,geolocation-!cn
 HOST-SUFFIX,android,geolocation-!cn
 HOST-SUFFIX,amazon,geolocation-!cn
 HOST-SUFFIX,jetbrains.ru,geolocation-!cn
-HOST-SUFFIX,synaptic.net,geolocation-!cn
+HOST-SUFFIX,tibetsupportgroup.org,geolocation-!cn
 HOST-SUFFIX,12joursdecadeauxdeitunes.com,geolocation-!cn
 HOST-SUFFIX,12vpn.com,geolocation-!cn
 HOST-SUFFIX,12vpn.net,geolocation-!cn
@@ -9869,7 +9869,7 @@ HOST-SUFFIX,forza.net,geolocation-!cn
 HOST-SUFFIX,forzamotorsport.net,geolocation-!cn
 HOST-SUFFIX,forzaracingchampionship.com,geolocation-!cn
 HOST-SUFFIX,forzarc.com,geolocation-!cn
-HOST-SUFFIX,jitouch.com,geolocation-!cn
+HOST-SUFFIX,fosebook.com,geolocation-!cn
 HOST-SUFFIX,fotiolia.com,geolocation-!cn
 HOST-SUFFIX,fotoiia.com,geolocation-!cn
 HOST-SUFFIX,fotolia-noticias.com,geolocation-!cn
@@ -13123,7 +13123,7 @@ HOST-SUFFIX,infinitetoons.com,geolocation-!cn
 HOST-SUFFIX,infinitetube.com,geolocation-!cn
 HOST-SUFFIX,infinityward.com,geolocation-!cn
 HOST-SUFFIX,influencersgonewild.com,geolocation-!cn
-HOST-SUFFIX,info-graf.fr,geolocation-!cn
+HOST-SUFFIX,jitouch.com,geolocation-!cn
 HOST-SUFFIX,infocert.digital,geolocation-!cn
 HOST-SUFFIX,infocert.it,geolocation-!cn
 HOST-SUFFIX,xiaomiflash.com,geolocation-!cn
@@ -14050,11 +14050,11 @@ HOST-SUFFIX,jingpin.org,geolocation-!cn
 HOST-SUFFIX,jinrizhiyi.news,geolocation-!cn
 HOST-SUFFIX,jintian.net,geolocation-!cn
 HOST-SUFFIX,jinx.com,geolocation-!cn
-HOST-SUFFIX,newchen.com,geolocation-!cn
+HOST-SUFFIX,jira-tcsbank.ru,geolocation-!cn
+HOST-SUFFIX,jira.com,geolocation-!cn
+HOST-SUFFIX,info-graf.fr,geolocation-!cn
 HOST-SUFFIX,12diasderegalosdeitunes.pe,geolocation-!cn
-HOST-SUFFIX,fosebook.com,geolocation-!cn
-HOST-SUFFIX,jitsi.org,geolocation-!cn
-HOST-SUFFIX,jiuse.ai,geolocation-!cn
+HOST-SUFFIX,visaeverywhereshop.com,geolocation-!cn
 HOST-SUFFIX,xbox360.eu,geolocation-!cn
 HOST-SUFFIX,jiuse.icu,geolocation-!cn
 HOST-SUFFIX,jiuse.io,geolocation-!cn
@@ -17254,7 +17254,7 @@ HOST-SUFFIX,newbienudes.com,geolocation-!cn
 HOST-SUFFIX,newbrazz.com,geolocation-!cn
 HOST-SUFFIX,willberiess.ru,geolocation-!cn
 HOST-SUFFIX,newcenturymc.com,geolocation-!cn
-HOST-SUFFIX,jira-tcsbank.ru,geolocation-!cn
+HOST-SUFFIX,newchen.com,geolocation-!cn
 HOST-SUFFIX,newdrediscount.com,geolocation-!cn
 HOST-SUFFIX,neweconomyforum.com,geolocation-!cn
 HOST-SUFFIX,newenergyfinance.com,geolocation-!cn
@@ -21720,6 +21720,7 @@ HOST-SUFFIX,sngb.ru,geolocation-!cn
 HOST-SUFFIX,snjulebu.com,geolocation-!cn
 HOST-SUFFIX,watch-my-gf.com,geolocation-!cn
 HOST-SUFFIX,snk-corp.info,geolocation-!cn
+HOST-SUFFIX,snkesports.com,geolocation-!cn
 HOST-SUFFIX,snkplaymore.info,geolocation-!cn
 HOST-SUFFIX,snmc.io,geolocation-!cn
 HOST-SUFFIX,snow.me,geolocation-!cn
@@ -22566,7 +22567,7 @@ HOST-SUFFIX,symauth.com,geolocation-!cn
 HOST-SUFFIX,symcb.com,geolocation-!cn
 HOST-SUFFIX,symcd.com,geolocation-!cn
 HOST-SUFFIX,synapse.org,geolocation-!cn
-HOST-SUFFIX,jira.com,geolocation-!cn
+HOST-SUFFIX,synaptic.net,geolocation-!cn
 HOST-SUFFIX,syncback.com,geolocation-!cn
 HOST-SUFFIX,synergyse.com,geolocation-!cn
 HOST-SUFFIX,synology.com,geolocation-!cn
@@ -23173,7 +23174,7 @@ HOST-SUFFIX,tibetpolicy.eu,geolocation-!cn
 HOST-SUFFIX,vpnhub.com,geolocation-!cn
 HOST-SUFFIX,tibetsociety.com,geolocation-!cn
 HOST-SUFFIX,tibetsun.com,geolocation-!cn
-HOST-SUFFIX,tibetsupportgroup.org,geolocation-!cn
+HOST-SUFFIX,jitsi.org,geolocation-!cn
 HOST-SUFFIX,tibetswiss.ch,geolocation-!cn
 HOST-SUFFIX,tibettelegraph.com,geolocation-!cn
 HOST-SUFFIX,tibettimes.net,geolocation-!cn
@@ -24627,7 +24628,7 @@ HOST-SUFFIX,visaeurope.at,geolocation-!cn
 HOST-SUFFIX,visaeurope.ch,geolocation-!cn
 HOST-SUFFIX,visaeurope.lu,geolocation-!cn
 HOST-SUFFIX,visaeurope.si,geolocation-!cn
-HOST-SUFFIX,visaeverywhereshop.com,geolocation-!cn
+HOST-SUFFIX,jiuse.ai,geolocation-!cn
 HOST-SUFFIX,visafintechfasttrack.com,geolocation-!cn
 HOST-SUFFIX,visafulfillment.com,geolocation-!cn
 HOST-SUFFIX,visagiftcard.us,geolocation-!cn
