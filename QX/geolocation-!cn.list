@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
 # HOST: 776
-# HOST-SUFFIX: 26474
-# TOTAL: 27250
+# HOST-SUFFIX: 26475
+# TOTAL: 27251
 HOST,1password.drift.click,geolocation-!cn
 HOST,3dns-1.adobe.com,geolocation-!cn
 HOST,3dns-2.adobe.com,geolocation-!cn
@@ -852,8 +852,8 @@ HOST-SUFFIX,aws,geolocation-!cn
 HOST-SUFFIX,apple,geolocation-!cn
 HOST-SUFFIX,android,geolocation-!cn
 HOST-SUFFIX,amazon,geolocation-!cn
-HOST-SUFFIX,jetbrains.ru,geolocation-!cn
-HOST-SUFFIX,tibetsupportgroup.org,geolocation-!cn
+HOST-SUFFIX,jetbrains.org,geolocation-!cn
+HOST-SUFFIX,okx.cab,geolocation-!cn
 HOST-SUFFIX,12joursdecadeauxdeitunes.com,geolocation-!cn
 HOST-SUFFIX,12vpn.com,geolocation-!cn
 HOST-SUFFIX,12vpn.net,geolocation-!cn
@@ -2123,6 +2123,7 @@ HOST-SUFFIX,ziggo.nl,geolocation-!cn
 HOST-SUFFIX,zibacity.com,geolocation-!cn
 HOST-SUFFIX,zi.media,geolocation-!cn
 HOST-SUFFIX,zhuzhushipin-app.com,geolocation-!cn
+HOST-SUFFIX,alibabacloudsso.com,geolocation-!cn
 HOST-SUFFIX,alicloud.com,geolocation-!cn
 HOST-SUFFIX,alienware.ae,geolocation-!cn
 HOST-SUFFIX,alienware.at,geolocation-!cn
@@ -4867,7 +4868,7 @@ HOST-SUFFIX,bmw-motorrad.rs,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.ru,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.sa,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.se,geolocation-!cn
-HOST-SUFFIX,bmw-motorrad.si,geolocation-!cn
+HOST-SUFFIX,jira.com,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.sk,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.sv,geolocation-!cn
 HOST-SUFFIX,bmw-motorrad.tw,geolocation-!cn
@@ -5929,7 +5930,7 @@ HOST-SUFFIX,cdn77.org,geolocation-!cn
 HOST-SUFFIX,cdnblackmyth.club,geolocation-!cn
 HOST-SUFFIX,cdninstagram.com,geolocation-!cn
 HOST-SUFFIX,cdnjs.com,geolocation-!cn
-HOST-SUFFIX,cdnlab.live,geolocation-!cn
+HOST-SUFFIX,jitsi.org,geolocation-!cn
 HOST-SUFFIX,cdnmail.ru,geolocation-!cn
 HOST-SUFFIX,cdnmhws.cc,geolocation-!cn
 HOST-SUFFIX,cdnmhwscc.vip,geolocation-!cn
@@ -13123,7 +13124,7 @@ HOST-SUFFIX,infinitetoons.com,geolocation-!cn
 HOST-SUFFIX,infinitetube.com,geolocation-!cn
 HOST-SUFFIX,infinityward.com,geolocation-!cn
 HOST-SUFFIX,influencersgonewild.com,geolocation-!cn
-HOST-SUFFIX,jitouch.com,geolocation-!cn
+HOST-SUFFIX,info-graf.fr,geolocation-!cn
 HOST-SUFFIX,infocert.digital,geolocation-!cn
 HOST-SUFFIX,infocert.it,geolocation-!cn
 HOST-SUFFIX,xiaomiflash.com,geolocation-!cn
@@ -14014,8 +14015,8 @@ HOST-SUFFIX,jetbrains.cloud,geolocation-!cn
 HOST-SUFFIX,jetbrains.com,geolocation-!cn
 HOST-SUFFIX,jetbrains.dev,geolocation-!cn
 HOST-SUFFIX,jetbrains.net,geolocation-!cn
-HOST-SUFFIX,jetbrains.org,geolocation-!cn
 HOST-SUFFIX,000webhost.com,geolocation-!cn
+HOST-SUFFIX,jetbrains.ru,geolocation-!cn
 HOST-SUFFIX,jetbrains.space,geolocation-!cn
 HOST-SUFFIX,jetbrains.team,geolocation-!cn
 HOST-SUFFIX,jetfuelapp.com,geolocation-!cn
@@ -14051,10 +14052,10 @@ HOST-SUFFIX,jinrizhiyi.news,geolocation-!cn
 HOST-SUFFIX,jintian.net,geolocation-!cn
 HOST-SUFFIX,jinx.com,geolocation-!cn
 HOST-SUFFIX,jira-tcsbank.ru,geolocation-!cn
-HOST-SUFFIX,jira.com,geolocation-!cn
-HOST-SUFFIX,info-graf.fr,geolocation-!cn
+HOST-SUFFIX,bmw-motorrad.si,geolocation-!cn
 HOST-SUFFIX,12diasderegalosdeitunes.pe,geolocation-!cn
-HOST-SUFFIX,visaeverywhereshop.com,geolocation-!cn
+HOST-SUFFIX,cdnlab.live,geolocation-!cn
+HOST-SUFFIX,jiuse.ai,geolocation-!cn
 HOST-SUFFIX,xbox360.eu,geolocation-!cn
 HOST-SUFFIX,jiuse.icu,geolocation-!cn
 HOST-SUFFIX,jiuse.io,geolocation-!cn
@@ -18116,7 +18117,7 @@ HOST-SUFFIX,okx-dns.com,geolocation-!cn
 HOST-SUFFIX,okx-dns1.com,geolocation-!cn
 HOST-SUFFIX,okx-dns2.com,geolocation-!cn
 HOST-SUFFIX,okx.ac,geolocation-!cn
-HOST-SUFFIX,okx.cab,geolocation-!cn
+HOST-SUFFIX,jitouch.com,geolocation-!cn
 HOST-SUFFIX,okx.com,geolocation-!cn
 HOST-SUFFIX,whitesaas.com,geolocation-!cn
 HOST-SUFFIX,older-women-movies.com,geolocation-!cn
@@ -23174,7 +23175,7 @@ HOST-SUFFIX,tibetpolicy.eu,geolocation-!cn
 HOST-SUFFIX,vpnhub.com,geolocation-!cn
 HOST-SUFFIX,tibetsociety.com,geolocation-!cn
 HOST-SUFFIX,tibetsun.com,geolocation-!cn
-HOST-SUFFIX,jitsi.org,geolocation-!cn
+HOST-SUFFIX,tibetsupportgroup.org,geolocation-!cn
 HOST-SUFFIX,tibetswiss.ch,geolocation-!cn
 HOST-SUFFIX,tibettelegraph.com,geolocation-!cn
 HOST-SUFFIX,tibettimes.net,geolocation-!cn
@@ -24628,7 +24629,7 @@ HOST-SUFFIX,visaeurope.at,geolocation-!cn
 HOST-SUFFIX,visaeurope.ch,geolocation-!cn
 HOST-SUFFIX,visaeurope.lu,geolocation-!cn
 HOST-SUFFIX,visaeurope.si,geolocation-!cn
-HOST-SUFFIX,jiuse.ai,geolocation-!cn
+HOST-SUFFIX,visaeverywhereshop.com,geolocation-!cn
 HOST-SUFFIX,visafintechfasttrack.com,geolocation-!cn
 HOST-SUFFIX,visafulfillment.com,geolocation-!cn
 HOST-SUFFIX,visagiftcard.us,geolocation-!cn
