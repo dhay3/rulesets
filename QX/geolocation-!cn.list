@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
-# HOST: 776
+# HOST: 772
 # HOST-SUFFIX: 26475
-# TOTAL: 27251
+# TOTAL: 27247
 HOST,1password.drift.click,geolocation-!cn
 HOST,3dns-1.adobe.com,geolocation-!cn
 HOST,3dns-2.adobe.com,geolocation-!cn
@@ -52,7 +52,6 @@ HOST,api.viu.now.com,geolocation-!cn
 HOST,apkmirror.disqus.com,geolocation-!cn
 HOST,apl-hamivideo.cdn.hinet.net,geolocation-!cn
 HOST,apple-tv-plus-press.apple.com,geolocation-!cn
-HOST,apple.com.akadns.net,geolocation-!cn
 HOST,appleworldwidedeveloper.hb-api.omtrdc.net,geolocation-!cn
 HOST,appleworldwidedeveloper.sc.omtrdc.net,geolocation-!cn
 HOST,appsgenaiserver-pa.clients.google.com,geolocation-!cn
@@ -104,7 +103,6 @@ HOST,clients1.google.com,geolocation-!cn
 HOST,cloudaicompanion.googleapis.com,geolocation-!cn
 HOST,cloudcode-pa.googleapis.com,geolocation-!cn
 HOST,cloudsync-prod.s3.amazonaws.com,geolocation-!cn
-HOST,configuration-lb.ls-apple.com.akadns.net,geolocation-!cn
 HOST,copilot-proxy.githubusercontent.com,geolocation-!cn
 HOST,copilot-telemetry-service.githubusercontent.com,geolocation-!cn
 HOST,copilot-telemetry.githubusercontent.com,geolocation-!cn
@@ -417,7 +415,6 @@ HOST,psg-int-eastus.cloudapp.net,geolocation-!cn
 HOST,pubg1.battleye.com,geolocation-!cn
 HOST,public-us-pingsx.api.clonoth.com,geolocation-!cn
 HOST,publicca.googleapis.com,geolocation-!cn
-HOST,push-apple.com.akadns.net,geolocation-!cn
 HOST,pvr-hamivideo.cdn.hinet.net,geolocation-!cn
 HOST,q676790b.pmhcjk.com,geolocation-!cn
 HOST,qualcomm.sc.omtrdc.net,geolocation-!cn
@@ -770,7 +767,6 @@ HOST,wwis-dubc1-vip96.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip97.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip98.adobe.com,geolocation-!cn
 HOST,wwis-dubc1-vip99.adobe.com,geolocation-!cn
-HOST,www-cdn.icloud.com.akadns.net,geolocation-!cn
 HOST,www.microsoft.com,geolocation-!cn
 HOST,www.quora.com.cdn.cloudflare.net,geolocation-!cn
 HOST,xtls.github.io,geolocation-!cn
