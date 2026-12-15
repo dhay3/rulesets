@@ -1,8 +1,8 @@
 # NAME: category-ip-geo-detect
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ip-geo-detect.list
-# HOST: 120
+# HOST: 121
 # HOST-SUFFIX: 1583
-# TOTAL: 1703
+# TOTAL: 1704
 HOST,2ip.kamensky-lab.ru,category-ip-geo-detect
 HOST,2ip.telecom24.link,category-ip-geo-detect
 HOST,am.i.mullvad.net,category-ip-geo-detect
@@ -108,6 +108,7 @@ HOST,myip.sdu.dk,category-ip-geo-detect
 HOST,myip.serverplus.tw,category-ip-geo-detect
 HOST,myip.telespex.com,category-ip-geo-detect
 HOST,myip.valkos.by,category-ip-geo-detect
+HOST,stat.ripe.net,category-ip-geo-detect
 HOST,twojeip.wp.pl,category-ip-geo-detect
 HOST,v6ip.mail.ru,category-ip-geo-detect
 HOST,whatismyip.akamai.com,category-ip-geo-detect
