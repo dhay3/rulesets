@@ -1,11 +1,12 @@
 # NAME: category-ip-geo-detect
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ip-geo-detect.list
-# HOST: 121
+# HOST: 122
 # HOST-SUFFIX: 1583
-# TOTAL: 1704
+# TOTAL: 1705
 HOST,2ip.kamensky-lab.ru,category-ip-geo-detect
 HOST,2ip.telecom24.link,category-ip-geo-detect
 HOST,am.i.mullvad.net,category-ip-geo-detect
+HOST,api.beacondb.net,category-ip-geo-detect
 HOST,check.torproject.org,category-ip-geo-detect
 HOST,checkip.amazonaws.com,category-ip-geo-detect
 HOST,checkip.dns.he.net,category-ip-geo-detect

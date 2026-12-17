@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
 # HOST: 777
-# HOST-SUFFIX: 26501
-# TOTAL: 27278
+# HOST-SUFFIX: 26503
+# TOTAL: 27280
 HOST,1password.drift.click,geolocation-!cn
 HOST,3dns-1.adobe.com,geolocation-!cn
 HOST,3dns-2.adobe.com,geolocation-!cn
@@ -854,7 +854,7 @@ HOST-SUFFIX,apple,geolocation-!cn
 HOST-SUFFIX,android,geolocation-!cn
 HOST-SUFFIX,amazon,geolocation-!cn
 HOST-SUFFIX,jfengtime.com,geolocation-!cn
-HOST-SUFFIX,binancezh.kim,geolocation-!cn
+HOST-SUFFIX,besterpornos.com,geolocation-!cn
 HOST-SUFFIX,12joursdecadeauxdeitunes.com,geolocation-!cn
 HOST-SUFFIX,12vpn.com,geolocation-!cn
 HOST-SUFFIX,12vpn.net,geolocation-!cn
@@ -3081,7 +3081,7 @@ HOST-SUFFIX,artnudegalleries.com,geolocation-!cn
 HOST-SUFFIX,artoferotica.info,geolocation-!cn
 HOST-SUFFIX,artstation.com,geolocation-!cn
 HOST-SUFFIX,artstationmedia.com,geolocation-!cn
-HOST-SUFFIX,artstor.org,geolocation-!cn
+HOST-SUFFIX,jiuse6666.com,geolocation-!cn
 HOST-SUFFIX,artstorm.com,geolocation-!cn
 HOST-SUFFIX,arvanstorage.ir,geolocation-!cn
 HOST-SUFFIX,arweave.org,geolocation-!cn
@@ -3671,7 +3671,7 @@ HOST-SUFFIX,bad.news,geolocation-!cn
 HOST-SUFFIX,badaas.com,geolocation-!cn
 HOST-SUFFIX,badasianpussy.com,geolocation-!cn
 HOST-SUFFIX,badgen.net,geolocation-!cn
-HOST-SUFFIX,jiuse6666.com,geolocation-!cn
+HOST-SUFFIX,badiucao.com,geolocation-!cn
 HOST-SUFFIX,badjojo.com,geolocation-!cn
 HOST-SUFFIX,badoinkvr.com,geolocation-!cn
 HOST-SUFFIX,badsexygirl.com,geolocation-!cn
@@ -4219,7 +4219,7 @@ HOST-SUFFIX,bestchange.net,geolocation-!cn
 HOST-SUFFIX,bestchange.ru,geolocation-!cn
 HOST-SUFFIX,bestclouddrive.com,geolocation-!cn
 HOST-SUFFIX,bestdori.com,geolocation-!cn
-HOST-SUFFIX,besterpornos.com,geolocation-!cn
+HOST-SUFFIX,jiuse821.com,geolocation-!cn
 HOST-SUFFIX,bestescortgirls.nl,geolocation-!cn
 HOST-SUFFIX,bestfreecams.club,geolocation-!cn
 HOST-SUFFIX,bestfreesexgames.com,geolocation-!cn
@@ -4413,7 +4413,7 @@ HOST-SUFFIX,binancezh.co,geolocation-!cn
 HOST-SUFFIX,binancezh.com,geolocation-!cn
 HOST-SUFFIX,binancezh.info,geolocation-!cn
 HOST-SUFFIX,binancezh.ink,geolocation-!cn
-HOST-SUFFIX,jiuse.io,geolocation-!cn
+HOST-SUFFIX,binancezh.kim,geolocation-!cn
 HOST-SUFFIX,binancezh.link,geolocation-!cn
 HOST-SUFFIX,binancezh.live,geolocation-!cn
 HOST-SUFFIX,binancezh.mobi,geolocation-!cn
@@ -14065,11 +14065,11 @@ HOST-SUFFIX,jitouch.com,geolocation-!cn
 HOST-SUFFIX,jitsi.org,geolocation-!cn
 HOST-SUFFIX,jiuse.ai,geolocation-!cn
 HOST-SUFFIX,xboxlive.com,geolocation-!cn
-HOST-SUFFIX,postimages.org,geolocation-!cn
+HOST-SUFFIX,jiuse.icu,geolocation-!cn
+HOST-SUFFIX,jiuse.io,geolocation-!cn
+HOST-SUFFIX,artstor.org,geolocation-!cn
 HOST-SUFFIX,12diasderegalosdeitunes.pe,geolocation-!cn
-HOST-SUFFIX,badiucao.com,geolocation-!cn
-HOST-SUFFIX,jiuse821.com,geolocation-!cn
-HOST-SUFFIX,jiuse822.com,geolocation-!cn
+HOST-SUFFIX,pshvpn.com,geolocation-!cn
 HOST-SUFFIX,jiuse823.com,geolocation-!cn
 HOST-SUFFIX,jivara.global,geolocation-!cn
 HOST-SUFFIX,jiyou520.com,geolocation-!cn
@@ -18270,6 +18270,7 @@ HOST-SUFFIX,opac-project.eu,geolocation-!cn
 HOST-SUFFIX,whitexxxtube.com,geolocation-!cn
 HOST-SUFFIX,openai.com,geolocation-!cn
 HOST-SUFFIX,openai.org,geolocation-!cn
+HOST-SUFFIX,openaifoundation.org,geolocation-!cn
 HOST-SUFFIX,openaimerge.com,geolocation-!cn
 HOST-SUFFIX,openamt.com,geolocation-!cn
 HOST-SUFFIX,openapiplatform.com,geolocation-!cn
@@ -19595,7 +19596,7 @@ HOST-SUFFIX,post852.com,geolocation-!cn
 HOST-SUFFIX,postbank.ir,geolocation-!cn
 HOST-SUFFIX,postegro.it,geolocation-!cn
 HOST-SUFFIX,postgresql.org,geolocation-!cn
-HOST-SUFFIX,jiuse.icu,geolocation-!cn
+HOST-SUFFIX,postimages.org,geolocation-!cn
 HOST-SUFFIX,postimg.cc,geolocation-!cn
 HOST-SUFFIX,postini.com,geolocation-!cn
 HOST-SUFFIX,postman.com,geolocation-!cn
@@ -19807,7 +19808,7 @@ HOST-SUFFIX,psbank.ru,geolocation-!cn
 HOST-SUFFIX,pscdn.co,geolocation-!cn
 HOST-SUFFIX,pscp.tv,geolocation-!cn
 HOST-SUFFIX,pse.is,geolocation-!cn
-HOST-SUFFIX,pshvpn.com,geolocation-!cn
+HOST-SUFFIX,jiuse822.com,geolocation-!cn
 HOST-SUFFIX,psiphon.ca,geolocation-!cn
 HOST-SUFFIX,psiphon3.com,geolocation-!cn
 HOST-SUFFIX,pskb.com,geolocation-!cn
@@ -22631,6 +22632,7 @@ HOST-SUFFIX,t2.ru,geolocation-!cn
 HOST-SUFFIX,t66y.com,geolocation-!cn
 HOST-SUFFIX,taa-usa.org,geolocation-!cn
 HOST-SUFFIX,taaze.tw,geolocation-!cn
+HOST-SUFFIX,tabbit.ai,geolocation-!cn
 HOST-SUFFIX,taboola.com,geolocation-!cn
 HOST-SUFFIX,tabooporn.tv,geolocation-!cn
 HOST-SUFFIX,tabooporns.com,geolocation-!cn
