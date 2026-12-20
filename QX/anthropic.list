@@ -1,0 +1,26 @@
+# NAME: anthropic
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/anthropic.list
+# HOST: 3
+# HOST-SUFFIX: 18
+# TOTAL: 21
+HOST,servd-anthropic-website.b-cdn.net,anthropic
+HOST-SUFFIX,ant.dev,anthropic
+HOST-SUFFIX,anthropic.com,anthropic
+HOST-SUFFIX,anthropic.team,anthropic
+HOST-SUFFIX,antspace.dev,anthropic
+HOST-SUFFIX,chatbotclaude.com,anthropic
+HOST-SUFFIX,clau.de,anthropic
+HOST-SUFFIX,claude.ai,anthropic
+HOST-SUFFIX,claude.app,anthropic
+HOST-SUFFIX,claude.com,anthropic
+HOST-SUFFIX,claude.dev,anthropic
+HOST-SUFFIX,claude.new,anthropic
+HOST-SUFFIX,claude.site,anthropic
+HOST-SUFFIX,claudeacademy.com,anthropic
+HOST-SUFFIX,claudemcpclient.com,anthropic
+HOST-SUFFIX,claudemcpcontent.com,anthropic
+HOST-SUFFIX,claudepages.dev,anthropic
+HOST-SUFFIX,claudestudio.com,anthropic
+HOST-SUFFIX,claudeusercontent.com,anthropic
+HOST,http-intake.logs.us5.datadoghq.com,anthropic
+HOST,o1158394.ingest.us.sentry.io,anthropic

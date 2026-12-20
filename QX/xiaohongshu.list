@@ -1,0 +1,17 @@
+# NAME: xiaohongshu
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/xiaohongshu.list
+# HOST: 0
+# HOST-SUFFIX: 12
+# TOTAL: 12
+HOST-SUFFIX,redelight.cn,xiaohongshu
+HOST-SUFFIX,rnote.com,xiaohongshu
+HOST-SUFFIX,xhscdn.com,xiaohongshu
+HOST-SUFFIX,xhscdn.net,xiaohongshu
+HOST-SUFFIX,xhslink.com,xiaohongshu
+HOST-SUFFIX,xhsrcdn.com,xiaohongshu
+HOST-SUFFIX,xiaohongshu.com,xiaohongshu
+HOST-SUFFIX,askdiandian.com,xiaohongshu
+HOST-SUFFIX,diandianlife.top,xiaohongshu
+HOST-SUFFIX,rednote.com,xiaohongshu
+HOST-SUFFIX,rednote.com.my,xiaohongshu
+HOST-SUFFIX,rednotecdn.com,xiaohongshu

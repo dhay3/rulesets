@@ -1,0 +1,8 @@
+# NAME: douban
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/douban.list
+# HOST: 0
+# HOST-SUFFIX: 3
+# TOTAL: 3
+HOST-SUFFIX,douban.com,douban
+HOST-SUFFIX,douban.fm,douban
+HOST-SUFFIX,doubanio.com,douban

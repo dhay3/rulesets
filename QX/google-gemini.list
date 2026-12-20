@@ -1,0 +1,63 @@
+# NAME: google-gemini
+# SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list
+# HOST: 22
+# HOST-SUFFIX: 36
+# TOTAL: 58
+HOST,ai.google.dev,google-gemini
+HOST,alkalicore-pa.clients.google.com,google-gemini
+HOST,alkalicore-pa.clients6.google.com,google-gemini
+HOST,alkalimakersuite-pa.clients.google.com,google-gemini
+HOST,alkalimakersuite-pa.clients6.google.com,google-gemini
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,google-gemini
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google-gemini
+HOST,geminiweb-pa.clients.google.com,google-gemini
+HOST,geminiweb-pa.clients6.google.com,google-gemini
+HOST,appsgenaiserver-pa.clients.google.com,google-gemini
+HOST,appsgenaiserver-pa.clients6.google.com,google-gemini
+HOST,appsgenaiserver-pa.googleapis.com,google-gemini
+HOST,cloudaicompanion.googleapis.com,google-gemini
+HOST,cloudcode-pa.googleapis.com,google-gemini
+HOST,daily-cloudcode-pa.googleapis.com,google-gemini
+HOST,notebooklm-pa.googleapis.com,google-gemini
+HOST,notebooklm.googleapis.com,google-gemini
+HOST,aicode.clients.google.com,google-gemini
+HOST,aicode.clients6.google.com,google-gemini
+HOST,antigravity-pa.googleapis.com,google-gemini
+HOST,antigravity.googleapis.com,google-gemini
+HOST,antigravity.static.usercontent.goog,google-gemini
+HOST-SUFFIX,notebook.google,google-gemini
+HOST-SUFFIX,deepmind.google,google-gemini
+HOST-SUFFIX,g.ai,google-gemini
+HOST-SUFFIX,gemma.ai,google-gemini
+HOST-SUFFIX,antigravity-unleash.goog,google-gemini
+HOST-SUFFIX,antigravity.google,google-gemini
+HOST-SUFFIX,generativeai.google,google-gemini
+HOST-SUFFIX,opal.google,google-gemini
+HOST-SUFFIX,ai.studio,google-gemini
+HOST-SUFFIX,flow.google,google-gemini
+HOST-SUFFIX,labs.google,google-gemini
+HOST-SUFFIX,gemini.google,google-gemini
+HOST-SUFFIX,jules.google,google-gemini
+HOST-SUFFIX,deepmind.com,google-gemini
+HOST-SUFFIX,notebooklm.google,google-gemini
+HOST-SUFFIX,notebooklm.google.com,google-gemini
+HOST-SUFFIX,aicode.googleapis.com,google-gemini
+HOST-SUFFIX,geller-pa.googleapis.com,google-gemini
+HOST-SUFFIX,gemini.gstatic.com,google-gemini
+HOST-SUFFIX,gemini.google.com,google-gemini
+HOST-SUFFIX,jules.google.com,google-gemini
+HOST-SUFFIX,bard.google.com,google-gemini
+HOST-SUFFIX,labs.google.com,google-gemini
+HOST-SUFFIX,aistudio.google.com,google-gemini
+HOST-SUFFIX,flow.google.com,google-gemini
+HOST-SUFFIX,aisandbox-pa.googleapis.com,google-gemini
+HOST-SUFFIX,notebook.google.com,google-gemini
+HOST-SUFFIX,aida.googleapis.com,google-gemini
+HOST-SUFFIX,makersuite.google.com,google-gemini
+HOST-SUFFIX,opal.google.com,google-gemini
+HOST-SUFFIX,robinfrontend-pa.googleapis.com,google-gemini
+HOST-SUFFIX,antigravity.google.com,google-gemini
+HOST-SUFFIX,proactivebackend-pa.googleapis.com,google-gemini
+HOST-SUFFIX,stitch.withgoogle.com,google-gemini
+HOST-SUFFIX,generativelanguage.googleapis.com,google-gemini
+HOST-SUFFIX,labstailwind.pa.googleapis.com,google-gemini
