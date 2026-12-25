@@ -3,7 +3,6 @@
 # HOST: 3
 # HOST-SUFFIX: 18
 # TOTAL: 21
-HOST,servd-anthropic-website.b-cdn.net,anthropic
 HOST-SUFFIX,ant.dev,anthropic
 HOST-SUFFIX,anthropic.com,anthropic
 HOST-SUFFIX,anthropic.team,anthropic
@@ -24,3 +23,4 @@ HOST-SUFFIX,claudestudio.com,anthropic
 HOST-SUFFIX,claudeusercontent.com,anthropic
 HOST,http-intake.logs.us5.datadoghq.com,anthropic
 HOST,o1158394.ingest.us.sentry.io,anthropic
+HOST,servd-anthropic-website.b-cdn.net,anthropic
