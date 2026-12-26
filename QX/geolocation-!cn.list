@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
 # HOST: 252
-# HOST-SUFFIX: 26695
-# TOTAL: 26947
+# HOST-SUFFIX: 26696
+# TOTAL: 26948
 HOST-SUFFIX,000webhost.com,geolocation-!cn
 HOST-SUFFIX,01.org,geolocation-!cn
 HOST-SUFFIX,02weqj32.com,geolocation-!cn
@@ -24764,6 +24764,7 @@ HOST-SUFFIX,welcomix.com,geolocation-!cn
 HOST-SUFFIX,weldberies.ru,geolocation-!cn
 HOST-SUFFIX,weldberres.ru,geolocation-!cn
 HOST-SUFFIX,weldberric.ru,geolocation-!cn
+HOST-SUFFIX,welib.gl,geolocation-!cn
 HOST-SUFFIX,wellberes.ru,geolocation-!cn
 HOST-SUFFIX,wellberies.ru,geolocation-!cn
 HOST-SUFFIX,wellfuckedwife.com,geolocation-!cn
