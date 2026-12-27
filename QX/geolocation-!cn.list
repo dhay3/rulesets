@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
 # HOST: 252
-# HOST-SUFFIX: 26696
-# TOTAL: 26948
+# HOST-SUFFIX: 26732
+# TOTAL: 26984
 HOST-SUFFIX,000webhost.com,geolocation-!cn
 HOST-SUFFIX,01.org,geolocation-!cn
 HOST-SUFFIX,02weqj32.com,geolocation-!cn
@@ -1814,6 +1814,7 @@ HOST-SUFFIX,annamilk.com,geolocation-!cn
 HOST-SUFFIX,annas-archive.gd,geolocation-!cn
 HOST-SUFFIX,annas-archive.gl,geolocation-!cn
 HOST-SUFFIX,annas-archive.pk,geolocation-!cn
+HOST-SUFFIX,anntw.com,geolocation-!cn
 HOST-SUFFIX,annualpelvicexam.com,geolocation-!cn
 HOST-SUFFIX,annualreviews.org,geolocation-!cn
 HOST-SUFFIX,anobii.com,geolocation-!cn
@@ -2413,6 +2414,7 @@ HOST-SUFFIX,asianwifeporn.com,geolocation-!cn
 HOST-SUFFIX,asianxxxvideos.cc,geolocation-!cn
 HOST-SUFFIX,asiaone.com,geolocation-!cn
 HOST-SUFFIX,asiasociety.org,geolocation-!cn
+HOST-SUFFIX,asiatimes.com,geolocation-!cn
 HOST-SUFFIX,asjmapihost.cc,geolocation-!cn
 HOST-SUFFIX,ask.com,geolocation-!cn
 HOST-SUFFIX,askfacebook.net,geolocation-!cn
@@ -4729,6 +4731,7 @@ HOST-SUFFIX,bunka.go.jp,geolocation-!cn
 HOST-SUFFIX,bunny.net,geolocation-!cn
 HOST-SUFFIX,bunnycdn.com,geolocation-!cn
 HOST-SUFFIX,bunnylust.com,geolocation-!cn
+HOST-SUFFIX,bunshun.jp,geolocation-!cn
 HOST-SUFFIX,burningcamel.com,geolocation-!cn
 HOST-SUFFIX,burstly.net,geolocation-!cn
 HOST-SUFFIX,burstlyrewards.com,geolocation-!cn
@@ -5227,6 +5230,7 @@ HOST-SUFFIX,cdnmail.ru,geolocation-!cn
 HOST-SUFFIX,cdnmhws.cc,geolocation-!cn
 HOST-SUFFIX,cdnmhwscc.vip,geolocation-!cn
 HOST-SUFFIX,cdnpure.com,geolocation-!cn
+HOST-SUFFIX,cdns.com.tw,geolocation-!cn
 HOST-SUFFIX,cdnuc.vip,geolocation-!cn
 HOST-SUFFIX,cdnvideo.ru,geolocation-!cn
 HOST-SUFFIX,cdnvideohub.com,geolocation-!cn
@@ -5424,9 +5428,11 @@ HOST-SUFFIX,cherrysave.com,geolocation-!cn
 HOST-SUFFIX,chess.com,geolocation-!cn
 HOST-SUFFIX,chesscomfiles.com,geolocation-!cn
 HOST-SUFFIX,chhongbi.org,geolocation-!cn
+HOST-SUFFIX,chiangraitimes.com,geolocation-!cn
 HOST-SUFFIX,chianxv.buzz,geolocation-!cn
 HOST-SUFFIX,chibabank.co.jp,geolocation-!cn
 HOST-SUFFIX,chibakogyo-bank.co.jp,geolocation-!cn
+HOST-SUFFIX,chibanippo.co.jp,geolocation-!cn
 HOST-SUFFIX,chicagolandbmw.com,geolocation-!cn
 HOST-SUFFIX,chicksonblackdicks.com,geolocation-!cn
 HOST-SUFFIX,chickstagram.com,geolocation-!cn
@@ -5524,6 +5530,7 @@ HOST-SUFFIX,cht.com.tw,geolocation-!cn
 HOST-SUFFIX,chtf.org.tw,geolocation-!cn
 HOST-SUFFIX,chuangb15.xyz,geolocation-!cn
 HOST-SUFFIX,chubbypornonly.com,geolocation-!cn
+HOST-SUFFIX,chugoku-np.co.jp,geolocation-!cn
 HOST-SUFFIX,chugokubank.co.jp,geolocation-!cn
 HOST-SUFFIX,chuneo.xyz,geolocation-!cn
 HOST-SUFFIX,chunja19.net,geolocation-!cn
@@ -5798,6 +5805,7 @@ HOST-SUFFIX,cnet.co.kr,geolocation-!cn
 HOST-SUFFIX,cnet.com,geolocation-!cn
 HOST-SUFFIX,cnet.de,geolocation-!cn
 HOST-SUFFIX,cnetfrance.fr,geolocation-!cn
+HOST-SUFFIX,cnews.com.tw,geolocation-!cn
 HOST-SUFFIX,cnivogue.com.au,geolocation-!cn
 HOST-SUFFIX,cnix-gov-cn.com,geolocation-!cn
 HOST-SUFFIX,cnn.com,geolocation-!cn
@@ -6794,6 +6802,7 @@ HOST-SUFFIX,diabrowser.engineering,geolocation-!cn
 HOST-SUFFIX,dialga.com,geolocation-!cn
 HOST-SUFFIX,dialogflow.com,geolocation-!cn
 HOST-SUFFIX,diamantewebcam.com,geolocation-!cn
+HOST-SUFFIX,diamond.jp,geolocation-!cn
 HOST-SUFFIX,diamondgirls.co.uk,geolocation-!cn
 HOST-SUFFIX,diamondgirlstudio.com,geolocation-!cn
 HOST-SUFFIX,dianapost.com,geolocation-!cn
@@ -10160,6 +10169,7 @@ HOST-SUFFIX,glitchwave.com,geolocation-!cn
 HOST-SUFFIX,global-sci.org,geolocation-!cn
 HOST-SUFFIX,globaledu.org,geolocation-!cn
 HOST-SUFFIX,globaljihad.net,geolocation-!cn
+HOST-SUFFIX,globalnewstv.com.tw,geolocation-!cn
 HOST-SUFFIX,globalrescue.net,geolocation-!cn
 HOST-SUFFIX,globalriskregulator.com,geolocation-!cn
 HOST-SUFFIX,globalsecurity.org,geolocation-!cn
@@ -10781,6 +10791,7 @@ HOST-SUFFIX,guishan.org,geolocation-!cn
 HOST-SUFFIX,gumroad.com,geolocation-!cn
 HOST-SUFFIX,gumtree.sg,geolocation-!cn
 HOST-SUFFIX,gunmabank.co.jp,geolocation-!cn
+HOST-SUFFIX,gunosy.com,geolocation-!cn
 HOST-SUFFIX,gunsamerica.com,geolocation-!cn
 HOST-SUFFIX,guo.media,geolocation-!cn
 HOST-SUFFIX,guochantube.com,geolocation-!cn
@@ -11403,6 +11414,7 @@ HOST-SUFFIX,hochu.tv,geolocation-!cn
 HOST-SUFFIX,hoes.com,geolocation-!cn
 HOST-SUFFIX,hoge.7jp.info,geolocation-!cn
 HOST-SUFFIX,hojemacau.com.mo,geolocation-!cn
+HOST-SUFFIX,hokkaido-np.co.jp,geolocation-!cn
 HOST-SUFFIX,hokkoku.co.jp,geolocation-!cn
 HOST-SUFFIX,hokuetsubank.co.jp,geolocation-!cn
 HOST-SUFFIX,hokutobank.co.jp,geolocation-!cn
@@ -11930,6 +11942,7 @@ HOST-SUFFIX,i-book.com,geolocation-!cn
 HOST-SUFFIX,i-book.net,geolocation-!cn
 HOST-SUFFIX,i-cable.com,geolocation-!cn
 HOST-SUFFIX,i-cablecomm.com,geolocation-!cn
+HOST-SUFFIX,i-meihua.com,geolocation-!cn
 HOST-SUFFIX,i-mobile.co.jp,geolocation-!cn
 HOST-SUFFIX,i-o-u.info,geolocation-!cn
 HOST-SUFFIX,i-scmp.com,geolocation-!cn
@@ -13112,6 +13125,7 @@ HOST-SUFFIX,iyouport.org,geolocation-!cn
 HOST-SUFFIX,iza.ne.jp,geolocation-!cn
 HOST-SUFFIX,izbank.ir,geolocation-!cn
 HOST-SUFFIX,izmirautodeskegitimleri.com,geolocation-!cn
+HOST-SUFFIX,j-cast.com,geolocation-!cn
 HOST-SUFFIX,j.mp,geolocation-!cn
 HOST-SUFFIX,j2objc.org,geolocation-!cn
 HOST-SUFFIX,jabcomix.com,geolocation-!cn
@@ -13312,6 +13326,7 @@ HOST-SUFFIX,jayspov.net,geolocation-!cn
 HOST-SUFFIX,jb.gg,geolocation-!cn
 HOST-SUFFIX,jb22.lol,geolocation-!cn
 HOST-SUFFIX,jbe-platform.com,geolocation-!cn
+HOST-SUFFIX,jbpress.ismedia.jp,geolocation-!cn
 HOST-SUFFIX,jburl.top,geolocation-!cn
 HOST-SUFFIX,jc11.tw,geolocation-!cn
 HOST-SUFFIX,jcpenney.com,geolocation-!cn
@@ -13619,6 +13634,7 @@ HOST-SUFFIX,kamisama-maeda-lab.com,geolocation-!cn
 HOST-SUFFIX,kamkombank.ru,geolocation-!cn
 HOST-SUFFIX,kampalaexclusiveescorts.com,geolocation-!cn
 HOST-SUFFIX,kanald.com.tr,geolocation-!cn
+HOST-SUFFIX,kanaloco.jp,geolocation-!cn
 HOST-SUFFIX,kanav.info,geolocation-!cn
 HOST-SUFFIX,kannewyork.com,geolocation-!cn
 HOST-SUFFIX,kanporno.com,geolocation-!cn
@@ -13858,6 +13874,7 @@ HOST-SUFFIX,knowyourmeme.com,geolocation-!cn
 HOST-SUFFIX,knoxemm.com,geolocation-!cn
 HOST-SUFFIX,koalaporn.com,geolocation-!cn
 HOST-SUFFIX,kobbeatssbydredk.com,geolocation-!cn
+HOST-SUFFIX,kobe-np.co.jp,geolocation-!cn
 HOST-SUFFIX,kobe-pastel.com,geolocation-!cn
 HOST-SUFFIX,kobo.com,geolocation-!cn
 HOST-SUFFIX,kobobooks.com,geolocation-!cn
@@ -13959,6 +13976,7 @@ HOST-SUFFIX,kyodo-d.jp,geolocation-!cn
 HOST-SUFFIX,kyodoimages.jp,geolocation-!cn
 HOST-SUFFIX,kyodonews.jp,geolocation-!cn
 HOST-SUFFIX,kyodonews.net,geolocation-!cn
+HOST-SUFFIX,kyoto-np.co.jp,geolocation-!cn
 HOST-SUFFIX,kyotobank.co.jp,geolocation-!cn
 HOST-SUFFIX,kyurem.com,geolocation-!cn
 HOST-SUFFIX,kzaobao.com,geolocation-!cn
@@ -16633,8 +16651,10 @@ HOST-SUFFIX,newpipe.net,geolocation-!cn
 HOST-SUFFIX,newpppp.com,geolocation-!cn
 HOST-SUFFIX,news.co.uk,geolocation-!cn
 HOST-SUFFIX,news.com.au,geolocation-!cn
+HOST-SUFFIX,news.livedoor.com,geolocation-!cn
 HOST-SUFFIX,news.mt.co.kr,geolocation-!cn
 HOST-SUFFIX,news.net.au,geolocation-!cn
+HOST-SUFFIX,news.ntv.co.jp,geolocation-!cn
 HOST-SUFFIX,news.seehua.com,geolocation-!cn
 HOST-SUFFIX,news1.kr,geolocation-!cn
 HOST-SUFFIX,news18.com,geolocation-!cn
@@ -16649,6 +16669,7 @@ HOST-SUFFIX,newscommercial.co.uk,geolocation-!cn
 HOST-SUFFIX,newsconcierge.com.au,geolocation-!cn
 HOST-SUFFIX,newscorp.com,geolocation-!cn
 HOST-SUFFIX,newscorpaustralia.com,geolocation-!cn
+HOST-SUFFIX,newsdig.tbs.co.jp,geolocation-!cn
 HOST-SUFFIX,newsensations.com,geolocation-!cn
 HOST-SUFFIX,newsextv.com,geolocation-!cn
 HOST-SUFFIX,newsexwap.com,geolocation-!cn
@@ -16662,6 +16683,7 @@ HOST-SUFFIX,newsmax.com,geolocation-!cn
 HOST-SUFFIX,newsmax.in,geolocation-!cn
 HOST-SUFFIX,newsmaxtv.com,geolocation-!cn
 HOST-SUFFIX,newsnowfox.com,geolocation-!cn
+HOST-SUFFIX,newspicks.com,geolocation-!cn
 HOST-SUFFIX,newsprestigenetwork.com.au,geolocation-!cn
 HOST-SUFFIX,newsprinters.co.uk,geolocation-!cn
 HOST-SUFFIX,newssyndication.com,geolocation-!cn
@@ -16785,6 +16807,7 @@ HOST-SUFFIX,nicomanga.jp,geolocation-!cn
 HOST-SUFFIX,niconico.com,geolocation-!cn
 HOST-SUFFIX,nicoseiga.jp,geolocation-!cn
 HOST-SUFFIX,nicovideo.jp,geolocation-!cn
+HOST-SUFFIX,nifty.com,geolocation-!cn
 HOST-SUFFIX,night.livedoor.biz,geolocation-!cn
 HOST-SUFFIX,nightclub.eu,geolocation-!cn
 HOST-SUFFIX,nights.fun,geolocation-!cn
@@ -17001,6 +17024,7 @@ HOST-SUFFIX,niosii.com,geolocation-!cn
 HOST-SUFFIX,niosii.net,geolocation-!cn
 HOST-SUFFIX,nipbank.ru,geolocation-!cn
 HOST-SUFFIX,nirsoft.net,geolocation-!cn
+HOST-SUFFIX,nishinippon.co.jp,geolocation-!cn
 HOST-SUFFIX,nishinipponbank.co.jp,geolocation-!cn
 HOST-SUFFIX,nist.gov,geolocation-!cn
 HOST-SUFFIX,nitter.cc,geolocation-!cn
@@ -17460,6 +17484,7 @@ HOST-SUFFIX,okcdn.ru,geolocation-!cn
 HOST-SUFFIX,okcoin.com,geolocation-!cn
 HOST-SUFFIX,okex.com,geolocation-!cn
 HOST-SUFFIX,okinawabank.co.jp,geolocation-!cn
+HOST-SUFFIX,okinawatimes.co.jp,geolocation-!cn
 HOST-SUFFIX,okiwine.jp,geolocation-!cn
 HOST-SUFFIX,okk.tw,geolocation-!cn
 HOST-SUFFIX,okkisokuho.com,geolocation-!cn
@@ -18396,6 +18421,7 @@ HOST-SUFFIX,pinterest.uk,geolocation-!cn
 HOST-SUFFIX,pinterest.vn,geolocation-!cn
 HOST-SUFFIX,pinterestmail.com,geolocation-!cn
 HOST-SUFFIX,pintool.com,geolocation-!cn
+HOST-SUFFIX,pinview.com.tw,geolocation-!cn
 HOST-SUFFIX,piratecams.com,geolocation-!cn
 HOST-SUFFIX,pirates-forum.org,geolocation-!cn
 HOST-SUFFIX,pirouvr.com,geolocation-!cn
@@ -19027,6 +19053,7 @@ HOST-SUFFIX,prepsure.com,geolocation-!cn
 HOST-SUFFIX,presentation.new,geolocation-!cn
 HOST-SUFFIX,presentationzen.com,geolocation-!cn
 HOST-SUFFIX,president.ir,geolocation-!cn
+HOST-SUFFIX,president.jp,geolocation-!cn
 HOST-SUFFIX,presidentlee.tw,geolocation-!cn
 HOST-SUFFIX,press.vin,geolocation-!cn
 HOST-SUFFIX,pressria.ru,geolocation-!cn
@@ -21040,6 +21067,7 @@ HOST-SUFFIX,sling.com,geolocation-!cn
 HOST-SUFFIX,slinginternational.com,geolocation-!cn
 HOST-SUFFIX,slobodnaevropa.mk,geolocation-!cn
 HOST-SUFFIX,slotbitches.com,geolocation-!cn
+HOST-SUFFIX,slownews.com,geolocation-!cn
 HOST-SUFFIX,slutload.com,geolocation-!cn
 HOST-SUFFIX,slutmoonbeam.com,geolocation-!cn
 HOST-SUFFIX,sluts.xyz,geolocation-!cn
@@ -21063,6 +21091,7 @@ HOST-SUFFIX,smartexpos.com,geolocation-!cn
 HOST-SUFFIX,smartfea.com,geolocation-!cn
 HOST-SUFFIX,smartline.com.au,geolocation-!cn
 HOST-SUFFIX,smartnastran.com,geolocation-!cn
+HOST-SUFFIX,smartnews.com,geolocation-!cn
 HOST-SUFFIX,smartone.com,geolocation-!cn
 HOST-SUFFIX,smartoneholdings.com,geolocation-!cn
 HOST-SUFFIX,smartonerobotics.com,geolocation-!cn
@@ -22038,6 +22067,7 @@ HOST-SUFFIX,taiwanjustice.net,geolocation-!cn
 HOST-SUFFIX,taiwanncf.org.tw,geolocation-!cn
 HOST-SUFFIX,taiwannews.com.tw,geolocation-!cn
 HOST-SUFFIX,taiwansex.tw,geolocation-!cn
+HOST-SUFFIX,taiwantimes.com.tw,geolocation-!cn
 HOST-SUFFIX,taiwantoday.tw,geolocation-!cn
 HOST-SUFFIX,taiwantt.org.tw,geolocation-!cn
 HOST-SUFFIX,tajimabank.co.jp,geolocation-!cn
@@ -22086,6 +22116,7 @@ HOST-SUFFIX,target.my.com,geolocation-!cn
 HOST-SUFFIX,target.vk.ru,geolocation-!cn
 HOST-SUFFIX,targetimg1.com,geolocation-!cn
 HOST-SUFFIX,tarkov.com,geolocation-!cn
+HOST-SUFFIX,taronews.tw,geolocation-!cn
 HOST-SUFFIX,tarr.uspto.gov,geolocation-!cn
 HOST-SUFFIX,tasexy.com,geolocation-!cn
 HOST-SUFFIX,tasexy.top,geolocation-!cn
@@ -22284,8 +22315,11 @@ HOST-SUFFIX,thai-xxx.com,geolocation-!cn
 HOST-SUFFIX,thai69.com,geolocation-!cn
 HOST-SUFFIX,thaichix.com,geolocation-!cn
 HOST-SUFFIX,thaicuties.com,geolocation-!cn
+HOST-SUFFIX,thaiexaminer.com,geolocation-!cn
 HOST-SUFFIX,thaigirls.net,geolocation-!cn
 HOST-SUFFIX,thaigirls100.net,geolocation-!cn
+HOST-SUFFIX,thaipbsworld.com,geolocation-!cn
+HOST-SUFFIX,thaipublica.org,geolocation-!cn
 HOST-SUFFIX,thanksloyalty.com,geolocation-!cn
 HOST-SUFFIX,thawte.com,geolocation-!cn
 HOST-SUFFIX,thawte.de,geolocation-!cn
@@ -22724,6 +22758,7 @@ HOST-SUFFIX,token.im,geolocation-!cn
 HOST-SUFFIX,tokenlon.im,geolocation-!cn
 HOST-SUFFIX,tokenplus.app,geolocation-!cn
 HOST-SUFFIX,tokyo-hot.com,geolocation-!cn
+HOST-SUFFIX,tokyo-np.co.jp,geolocation-!cn
 HOST-SUFFIX,tokyo-porn-tube.com,geolocation-!cn
 HOST-SUFFIX,tokyo-sports.co.jp,geolocation-!cn
 HOST-SUFFIX,tokyo-tosho.net,geolocation-!cn
@@ -23222,6 +23257,7 @@ HOST-SUFFIX,twttr.net,geolocation-!cn
 HOST-SUFFIX,twvid.com,geolocation-!cn
 HOST-SUFFIX,tx.me,geolocation-!cn
 HOST-SUFFIX,tx5254.com,geolocation-!cn
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,geolocation-!cn
 HOST-SUFFIX,txcloud.net,geolocation-!cn
 HOST-SUFFIX,txdirectv.com,geolocation-!cn
 HOST-SUFFIX,txqzz34r.com,geolocation-!cn
