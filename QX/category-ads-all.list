@@ -1,8 +1,8 @@
 # NAME: category-ads-all
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list
-# HOST: 161
+# HOST: 162
 # HOST-SUFFIX: 755
-# TOTAL: 916
+# TOTAL: 917
 HOST-SUFFIX,1rx.io,category-ads-all
 HOST-SUFFIX,2mdn-cn.net,category-ads-all
 HOST-SUFFIX,2mdn.net,category-ads-all
@@ -860,6 +860,7 @@ HOST,metrika.kontur.ru,category-ads-all
 HOST,new-adv.ozon.ru,category-ads-all
 HOST,o207216.ingest.sentry.io,category-ads-all
 HOST,o207216.ingest.us.sentry.io,category-ads-all
+HOST,o30969.ingest.us.sentry.io,category-ads-all
 HOST,o33249.ingest.sentry.io,category-ads-all
 HOST,o33249.ingest.us.sentry.io,category-ads-all
 HOST,o4504926511693824.ingest.sentry.io,category-ads-all

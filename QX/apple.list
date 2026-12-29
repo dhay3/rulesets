@@ -1,8 +1,8 @@
 # NAME: apple
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/apple.list
-# HOST: 248
+# HOST: 249
 # HOST-SUFFIX: 1420
-# TOTAL: 1668
+# TOTAL: 1669
 HOST-SUFFIX,100beatscheap.com,apple
 HOST-SUFFIX,12diasdepresentesdeitunes.com,apple
 HOST-SUFFIX,12diasderegalosdeitunes.cl,apple
@@ -1500,6 +1500,7 @@ HOST,cstat.apple.com,apple
 HOST,cstat.cdn-apple.com,apple
 HOST,dd-cdn.origin-apple.com.akadns.net,apple
 HOST,dejavu.apple.com,apple
+HOST,device-config.pcms.apple.com,apple
 HOST,devimages-cdn.apple.com,apple
 HOST,devstreaming-cdn.apple.com,apple
 HOST,discussionschinese.apple.com,apple

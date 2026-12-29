@@ -1,8 +1,8 @@
 # NAME: category-ai-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.list
-# HOST: 54
-# HOST-SUFFIX: 199
-# TOTAL: 253
+# HOST: 55
+# HOST-SUFFIX: 200
+# TOTAL: 255
 HOST-SUFFIX,agentclientprotocol.com,category-ai-!cn
 HOST-SUFFIX,ai.dev,category-ai-!cn
 HOST-SUFFIX,ai.google.dev,category-ai-!cn
@@ -180,6 +180,7 @@ HOST-SUFFIX,searchgpt.com,category-ai-!cn
 HOST-SUFFIX,sider.ai,category-ai-!cn
 HOST-SUFFIX,sora.com,category-ai-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-!cn
+HOST-SUFFIX,stitch.google.com,category-ai-!cn
 HOST-SUFFIX,stitch.withgoogle.com,category-ai-!cn
 HOST-SUFFIX,suno.ai,category-ai-!cn
 HOST-SUFFIX,suno.com,category-ai-!cn
@@ -254,5 +255,6 @@ HOST,production-copilot-host-westus.webpubsub.azure.com,category-ai-!cn
 HOST,production-openaicom-storage.azureedge.net,category-ai-!cn
 HOST,robinfrontend-pa.googleapis.com,category-ai-!cn
 HOST,servd-anthropic-website.b-cdn.net,category-ai-!cn
+HOST,stitch.googleapis.com,category-ai-!cn
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,category-ai-!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,category-ai-!cn

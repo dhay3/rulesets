@@ -1,8 +1,8 @@
 # NAME: google-gemini
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list
-# HOST: 31
-# HOST-SUFFIX: 30
-# TOTAL: 61
+# HOST: 32
+# HOST-SUFFIX: 31
+# TOTAL: 63
 HOST-SUFFIX,ai.dev,google-gemini
 HOST-SUFFIX,ai.google.dev,google-gemini
 HOST-SUFFIX,ai.studio,google-gemini
@@ -32,6 +32,7 @@ HOST-SUFFIX,notebooklm.google,google-gemini
 HOST-SUFFIX,notebooklm.google.com,google-gemini
 HOST-SUFFIX,opal.google,google-gemini
 HOST-SUFFIX,opal.google.com,google-gemini
+HOST-SUFFIX,stitch.google.com,google-gemini
 HOST-SUFFIX,stitch.withgoogle.com,google-gemini
 HOST,aicode.clients.google.com,google-gemini
 HOST,aicode.clients6.google.com,google-gemini
@@ -62,5 +63,6 @@ HOST,notebooklm-pa.googleapis.com,google-gemini
 HOST,notebooklm.googleapis.com,google-gemini
 HOST,proactivebackend-pa.googleapis.com,google-gemini
 HOST,robinfrontend-pa.googleapis.com,google-gemini
+HOST,stitch.googleapis.com,google-gemini
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,google-gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,google-gemini
