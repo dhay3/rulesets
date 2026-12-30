@@ -1,8 +1,8 @@
 # NAME: geolocation-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/geolocation-!cn.list
-# HOST: 253
-# HOST-SUFFIX: 26749
-# TOTAL: 27002
+# HOST: 254
+# HOST-SUFFIX: 26759
+# TOTAL: 27013
 HOST-SUFFIX,000webhost.com,geolocation-!cn
 HOST-SUFFIX,01.org,geolocation-!cn
 HOST-SUFFIX,02weqj32.com,geolocation-!cn
@@ -926,10 +926,13 @@ HOST-SUFFIX,adpl.org.hk,geolocation-!cn
 HOST-SUFFIX,adporn.cc,geolocation-!cn
 HOST-SUFFIX,adpornu.xyz,geolocation-!cn
 HOST-SUFFIX,ads-api.duolingo.com,geolocation-!cn
+HOST-SUFFIX,ads-api.tiktok.com,geolocation-!cn
 HOST-SUFFIX,ads-pixiv.net,geolocation-!cn
+HOST-SUFFIX,ads-sg.tiktok.com,geolocation-!cn
 HOST-SUFFIX,ads-twitter.com,geolocation-!cn
 HOST-SUFFIX,ads-twitter.com,geolocation-!cn
 HOST-SUFFIX,ads.sber.ru,geolocation-!cn
+HOST-SUFFIX,ads.tiktok.com,geolocation-!cn
 HOST-SUFFIX,ads.viqeo.tv,geolocation-!cn
 HOST-SUFFIX,ads.yahoo.com,geolocation-!cn
 HOST-SUFFIX,ads.yandex.ru,geolocation-!cn
@@ -1741,6 +1744,7 @@ HOST-SUFFIX,analscreen.com,geolocation-!cn
 HOST-SUFFIX,analtime.org,geolocation-!cn
 HOST-SUFFIX,analvids.com,geolocation-!cn
 HOST-SUFFIX,analytics-alv.google.com,geolocation-!cn
+HOST-SUFFIX,analytics-sg.tiktok.com,geolocation-!cn
 HOST-SUFFIX,analytics.cloud.unity3d.com,geolocation-!cn
 HOST-SUFFIX,analytics.facebook.com,geolocation-!cn
 HOST-SUFFIX,analytics.tiktok.com,geolocation-!cn
@@ -2252,6 +2256,7 @@ HOST-SUFFIX,applexpo.net,geolocation-!cn
 HOST-SUFFIX,applezh.com,geolocation-!cn
 HOST-SUFFIX,applf.com,geolocation-!cn
 HOST-SUFFIX,applfe.com,geolocation-!cn
+HOST-SUFFIX,applicationinsights.azure.com,geolocation-!cn
 HOST-SUFFIX,applicationinsights.io,geolocation-!cn
 HOST-SUFFIX,applicationinsights.net,geolocation-!cn
 HOST-SUFFIX,applle.com,geolocation-!cn
@@ -12412,7 +12417,6 @@ HOST-SUFFIX,imtagram.com,geolocation-!cn
 HOST-SUFFIX,imtintl.com,geolocation-!cn
 HOST-SUFFIX,imzog.com,geolocation-!cn
 HOST-SUFFIX,in-bank.ru,geolocation-!cn
-HOST-SUFFIX,in.applicationinsights.azure.com,geolocation-!cn
 HOST-SUFFIX,inaporn.com,geolocation-!cn
 HOST-SUFFIX,inasian.club,geolocation-!cn
 HOST-SUFFIX,inbox.ru,geolocation-!cn
@@ -12575,6 +12579,7 @@ HOST-SUFFIX,instgram.com,geolocation-!cn
 HOST-SUFFIX,institut-tibetain.org,geolocation-!cn
 HOST-SUFFIX,instituteofwar.org,geolocation-!cn
 HOST-SUFFIX,insuyo.xyz,geolocation-!cn
+HOST-SUFFIX,int-azure-api.net,geolocation-!cn
 HOST-SUFFIX,intagram.com,geolocation-!cn
 HOST-SUFFIX,intagrm.com,geolocation-!cn
 HOST-SUFFIX,intc.com,geolocation-!cn
@@ -16433,6 +16438,7 @@ HOST-SUFFIX,namethatporn.com,geolocation-!cn
 HOST-SUFFIX,namethatpornad.com,geolocation-!cn
 HOST-SUFFIX,namu.wiki,geolocation-!cn
 HOST-SUFFIX,nan-net.com,geolocation-!cn
+HOST-SUFFIX,nano.org,geolocation-!cn
 HOST-SUFFIX,nanopool.org,geolocation-!cn
 HOST-SUFFIX,nantobank.co.jp,geolocation-!cn
 HOST-SUFFIX,nanyang.com,geolocation-!cn
@@ -21630,6 +21636,7 @@ HOST-SUFFIX,starlink.com,geolocation-!cn
 HOST-SUFFIX,starott.com,geolocation-!cn
 HOST-SUFFIX,starp2p.com,geolocation-!cn
 HOST-SUFFIX,starplus.com,geolocation-!cn
+HOST-SUFFIX,starrails.com,geolocation-!cn
 HOST-SUFFIX,starship-ent.com,geolocation-!cn
 HOST-SUFFIX,starsze.icu,geolocation-!cn
 HOST-SUFFIX,start.com,geolocation-!cn
@@ -23530,6 +23537,7 @@ HOST-SUFFIX,ustream.tv,geolocation-!cn
 HOST-SUFFIX,usvimosquito.com,geolocation-!cn
 HOST-SUFFIX,usvimosquitoproject.com,geolocation-!cn
 HOST-SUFFIX,utdstc.com,geolocation-!cn
+HOST-SUFFIX,utopia.cool,geolocation-!cn
 HOST-SUFFIX,utopianpal.com,geolocation-!cn
 HOST-SUFFIX,uug22.com,geolocation-!cn
 HOST-SUFFIX,uug23.com,geolocation-!cn
@@ -24246,6 +24254,7 @@ HOST-SUFFIX,vmwsalesrewards.com,geolocation-!cn
 HOST-SUFFIX,vmwservices.com,geolocation-!cn
 HOST-SUFFIX,vmwxw.com,geolocation-!cn
 HOST-SUFFIX,vnanchoi.ca,geolocation-!cn
+HOST-SUFFIX,vneshtbank.ru,geolocation-!cn
 HOST-SUFFIX,vnet.link,geolocation-!cn
 HOST-SUFFIX,vnware.net,geolocation-!cn
 HOST-SUFFIX,voa.gov,geolocation-!cn
@@ -25010,6 +25019,7 @@ HOST-SUFFIX,wilsoncenter.org,geolocation-!cn
 HOST-SUFFIX,wimpmusic.com,geolocation-!cn
 HOST-SUFFIX,windows,geolocation-!cn
 HOST-SUFFIX,windows-int.net,geolocation-!cn
+HOST-SUFFIX,windows-ppe.net,geolocation-!cn
 HOST-SUFFIX,windows.com,geolocation-!cn
 HOST-SUFFIX,windows.net,geolocation-!cn
 HOST-SUFFIX,windows.nl,geolocation-!cn
@@ -26765,6 +26775,7 @@ HOST,adblogger.vk.ru,geolocation-!cn
 HOST,adeventtracker.spotify.com,geolocation-!cn
 HOST,adfstat.yandex.ru,geolocation-!cn
 HOST,adobeereg.com,geolocation-!cn
+HOST,ads-api.twitter.com,geolocation-!cn
 HOST,ads-gate.wildberries.ru,geolocation-!cn
 HOST,ads-img.mozilla.org,geolocation-!cn
 HOST,ads-integration.rustore.ru,geolocation-!cn
@@ -26854,7 +26865,6 @@ HOST,courses.myecnu.org,geolocation-!cn
 HOST,crl.versign.net,geolocation-!cn
 HOST,databank.worldbank.org,geolocation-!cn
 HOST,datarouter.apps.netherrealm.com,geolocation-!cn
-HOST,dc.applicationinsights.azure.com,geolocation-!cn
 HOST,dc.services.visualstudio.com,geolocation-!cn
 HOST,deribit.cdn.prismic.io,geolocation-!cn
 HOST,deutschewelle.h-cdn.com,geolocation-!cn
@@ -26883,7 +26893,6 @@ HOST,informer.yandex.ru,geolocation-!cn
 HOST,licdn.cn.cdn20.com,geolocation-!cn
 HOST,link.theplatform.com,geolocation-!cn
 HOST,live-patreon-marketing.pantheonsite.io,geolocation-!cn
-HOST,live.applicationinsights.azure.com,geolocation-!cn
 HOST,log.strm.yandex.ru,geolocation-!cn
 HOST,loyalnost-adv.ozon.ru,geolocation-!cn
 HOST,marketing-info.wildberries.ru,geolocation-!cn
@@ -26975,6 +26984,8 @@ HOST,stats.dev.telega.info,geolocation-!cn
 HOST,stats.rustore.ru,geolocation-!cn
 HOST,stats.telega.info,geolocation-!cn
 HOST,stats.vk-portal.net,geolocation-!cn
+HOST,stats.wordpress.com,geolocation-!cn
+HOST,stats.wp.com,geolocation-!cn
 HOST,stdtime.gov.hk,geolocation-!cn
 HOST,straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com,geolocation-!cn
 HOST,supercell.helpshift.com,geolocation-!cn

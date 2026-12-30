@@ -1,8 +1,8 @@
 # NAME: twitter
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/twitter.list
-# HOST: 1
+# HOST: 2
 # HOST-SUFFIX: 24
-# TOTAL: 25
+# TOTAL: 26
 HOST-SUFFIX,ads-twitter.com,twitter
 HOST-SUFFIX,cms-twdigitalassets.com,twitter
 HOST-SUFFIX,periscope.tv,twitter
@@ -27,4 +27,5 @@ HOST-SUFFIX,twttr.net,twitter
 HOST-SUFFIX,twvid.com,twitter
 HOST-SUFFIX,vine.co,twitter
 HOST-SUFFIX,x.com,twitter
+HOST,ads-api.twitter.com,twitter
 HOST,o30969.ingest.us.sentry.io,twitter

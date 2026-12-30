@@ -1,8 +1,8 @@
 # NAME: google-gemini
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google-gemini.list
 # HOST: 32
-# HOST-SUFFIX: 31
-# TOTAL: 63
+# HOST-SUFFIX: 32
+# TOTAL: 64
 HOST-SUFFIX,ai.dev,google-gemini
 HOST-SUFFIX,ai.google.dev,google-gemini
 HOST-SUFFIX,ai.studio,google-gemini
@@ -21,6 +21,7 @@ HOST-SUFFIX,gemini.google.com,google-gemini
 HOST-SUFFIX,gemini.gstatic.com,google-gemini
 HOST-SUFFIX,gemma.ai,google-gemini
 HOST-SUFFIX,generativeai.google,google-gemini
+HOST-SUFFIX,google.ai,google-gemini
 HOST-SUFFIX,jules.google,google-gemini
 HOST-SUFFIX,jules.google.com,google-gemini
 HOST-SUFFIX,labs.google,google-gemini

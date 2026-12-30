@@ -1,8 +1,8 @@
 # NAME: google
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/google.list
 # HOST: 125
-# HOST-SUFFIX: 858
-# TOTAL: 983
+# HOST-SUFFIX: 859
+# TOTAL: 984
 HOST-SUFFIX,0emm.com,google
 HOST-SUFFIX,1e100.net,google
 HOST-SUFFIX,1ucrs.com,google
@@ -255,6 +255,7 @@ HOST-SUFFIX,google-analytics.com,google
 HOST-SUFFIX,google-syndication.com,google
 HOST-SUFFIX,google.ad,google
 HOST-SUFFIX,google.ae,google
+HOST-SUFFIX,google.ai,google
 HOST-SUFFIX,google.al,google
 HOST-SUFFIX,google.am,google
 HOST-SUFFIX,google.as,google

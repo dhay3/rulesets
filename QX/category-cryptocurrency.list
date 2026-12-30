@@ -1,8 +1,8 @@
 # NAME: category-cryptocurrency
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-cryptocurrency.list
 # HOST: 8
-# HOST-SUFFIX: 240
-# TOTAL: 248
+# HOST-SUFFIX: 241
+# TOTAL: 249
 HOST-SUFFIX,1inch.io,category-cryptocurrency
 HOST-SUFFIX,aave.com,category-cryptocurrency
 HOST-SUFFIX,asproex.com,category-cryptocurrency
@@ -173,6 +173,7 @@ HOST-SUFFIX,mexc.co,category-cryptocurrency
 HOST-SUFFIX,mexc.com,category-cryptocurrency
 HOST-SUFFIX,mexcsensors.com,category-cryptocurrency
 HOST-SUFFIX,mytokenapi.com,category-cryptocurrency
+HOST-SUFFIX,nano.org,category-cryptocurrency
 HOST-SUFFIX,nexo.com,category-cryptocurrency
 HOST-SUFFIX,nexo.io,category-cryptocurrency
 HOST-SUFFIX,nftstatic.com,category-cryptocurrency

@@ -1,8 +1,8 @@
 # NAME: microsoft
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/microsoft.list
-# HOST: 73
-# HOST-SUFFIX: 640
-# TOTAL: 713
+# HOST: 71
+# HOST-SUFFIX: 643
+# TOTAL: 714
 HOST-SUFFIX,1drv.com,microsoft
 HOST-SUFFIX,1drv.ms,microsoft
 HOST-SUFFIX,21vbc.com,microsoft
@@ -19,6 +19,7 @@ HOST-SUFFIX,api-extractor.com,microsoft
 HOST-SUFFIX,apihub-internal.cn,microsoft
 HOST-SUFFIX,apisof.net,microsoft
 HOST-SUFFIX,appcenter.ms,microsoft
+HOST-SUFFIX,applicationinsights.azure.com,microsoft
 HOST-SUFFIX,applicationinsights.io,microsoft
 HOST-SUFFIX,applicationinsights.net,microsoft
 HOST-SUFFIX,appserviceenvironment.cn,microsoft
@@ -92,6 +93,7 @@ HOST-SUFFIX,azurecosmosdb.info,microsoft
 HOST-SUFFIX,azurecosmosdb.net,microsoft
 HOST-SUFFIX,azurecr-test.cn,microsoft
 HOST-SUFFIX,azurecr.cn,microsoft
+HOST-SUFFIX,azurecr.io,microsoft
 HOST-SUFFIX,azuredatabricks.net,microsoft
 HOST-SUFFIX,azuredevopslaunch.com,microsoft
 HOST-SUFFIX,azuredigitaltwin.com,microsoft
@@ -251,9 +253,9 @@ HOST-SUFFIX,ie11.com,microsoft
 HOST-SUFFIX,ie8.co,microsoft
 HOST-SUFFIX,ie9.com,microsoft
 HOST-SUFFIX,imaginecup.pl,microsoft
-HOST-SUFFIX,in.applicationinsights.azure.com,microsoft
 HOST-SUFFIX,ingads.com,microsoft
 HOST-SUFFIX,insiderdevtour.com,microsoft
+HOST-SUFFIX,int-azure-api.net,microsoft
 HOST-SUFFIX,internetexplorer.co,microsoft
 HOST-SUFFIX,internetexplorer.com,microsoft
 HOST-SUFFIX,intunewiki.com,microsoft
@@ -605,6 +607,7 @@ HOST-SUFFIX,wbd.ms,microsoft
 HOST-SUFFIX,what-fan.net,microsoft
 HOST-SUFFIX,windows,microsoft
 HOST-SUFFIX,windows-int.net,microsoft
+HOST-SUFFIX,windows-ppe.net,microsoft
 HOST-SUFFIX,windows.com,microsoft
 HOST-SUFFIX,windows.net,microsoft
 HOST-SUFFIX,windows.nl,microsoft
@@ -657,7 +660,6 @@ HOST,collaborateppe.download.prss.microsoft.com,microsoft
 HOST,copilot-telemetry-service.githubusercontent.com,microsoft
 HOST,copilot-telemetry.githubusercontent.com,microsoft
 HOST,ctldl.windowsupdate.com,microsoft
-HOST,dc.applicationinsights.azure.com,microsoft
 HOST,dc.services.visualstudio.com,microsoft
 HOST,developer.microsoft.com,microsoft
 HOST,download.microsoft.com,microsoft
@@ -678,7 +680,6 @@ HOST,itacademy.download.prss.microsoft.com,microsoft
 HOST,itacademyuat.download.prss.microsoft.com,microsoft
 HOST,lex.download.prss.microsoft.com,microsoft
 HOST,lexuat.download.prss.microsoft.com,microsoft
-HOST,live.applicationinsights.azure.com,microsoft
 HOST,mbs.download.prss.microsoft.com,microsoft
 HOST,mpnbenefits.download.prss.microsoft.com,microsoft
 HOST,mpnbenefitsrtl.download.prss.microsoft.com,microsoft
