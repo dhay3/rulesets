@@ -1,8 +1,8 @@
 # NAME: category-ai-!cn
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ai-!cn.list
 # HOST: 55
-# HOST-SUFFIX: 201
-# TOTAL: 256
+# HOST-SUFFIX: 202
+# TOTAL: 257
 HOST-SUFFIX,agentclientprotocol.com,category-ai-!cn
 HOST-SUFFIX,ai.dev,category-ai-!cn
 HOST-SUFFIX,ai.google.dev,category-ai-!cn
@@ -200,6 +200,7 @@ HOST-SUFFIX,v0.dev,category-ai-!cn
 HOST-SUFFIX,vibes.ai,category-ai-!cn
 HOST-SUFFIX,windsurf.build,category-ai-!cn
 HOST-SUFFIX,windsurf.com,category-ai-!cn
+HOST-SUFFIX,workbuddy.ai,category-ai-!cn
 HOST-SUFFIX,x.ai,category-ai-!cn
 HOST-SUFFIX,youmind.ai,category-ai-!cn
 HOST-SUFFIX,youmind.com,category-ai-!cn

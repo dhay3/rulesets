@@ -1,8 +1,8 @@
 # NAME: category-ads-all
 # SOURCE: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/category-ads-all.list
 # HOST: 163
-# HOST-SUFFIX: 741
-# TOTAL: 904
+# HOST-SUFFIX: 742
+# TOTAL: 905
 HOST-SUFFIX,1rx.io,category-ads-all
 HOST-SUFFIX,2mdn-cn.net,category-ads-all
 HOST-SUFFIX,2mdn.net,category-ads-all
@@ -125,6 +125,7 @@ HOST-SUFFIX,ads.yandex.ru,category-ads-all
 HOST-SUFFIX,ads.yandex,category-ads-all
 HOST-SUFFIX,ads.youtube.com,category-ads-all
 HOST-SUFFIX,adsadvisor.io,category-ads-all
+HOST-SUFFIX,adsbygoogle.com,category-ads-all
 HOST-SUFFIX,adscdn.baidu.com,category-ads-all
 HOST-SUFFIX,adsclick.qq.com,category-ads-all
 HOST-SUFFIX,adse.wsa.ximalaya.com,category-ads-all
